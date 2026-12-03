@@ -10,49 +10,57 @@
      "id": "cachorro",
      "name": "Cachorro",
      "wiki": "Dog",
-     "name_de": "Hund"
+     "name_de": "Hund",
+     "sound_src": "File:Barking of a dog 2.ogg"
     },
     {
      "id": "gato",
      "name": "Gato",
      "wiki": "Cat",
-     "name_de": "Katze"
+     "name_de": "Katze",
+     "sound_src": "File:Felis silvestris catus meows.ogg"
     },
     {
      "id": "vaca",
      "name": "Vaca",
      "wiki": "Cattle",
-     "name_de": "Kuh"
+     "name_de": "Kuh",
+     "sound_src": "File:Single Cow Moo.ogg"
     },
     {
      "id": "cavalo",
      "name": "Cavalo",
      "wiki": "Horse",
-     "name_de": "Pferd"
+     "name_de": "Pferd",
+     "sound_src": "File:Wiehern.ogg"
     },
     {
      "id": "porco",
      "name": "Porco",
      "wiki": "Domestic pig",
-     "name_de": "Schwein"
+     "name_de": "Schwein",
+     "sound_src": "File:Pig grunt - Erdie.ogg"
     },
     {
      "id": "ovelha",
      "name": "Ovelha",
      "wiki": "Sheep",
-     "name_de": "Schaf"
+     "name_de": "Schaf",
+     "sound_src": "File:Sheep bleating.ogg"
     },
     {
      "id": "galinha",
      "name": "Galinha",
      "wiki": "Chicken",
-     "name_de": "Henne"
+     "name_de": "Henne",
+     "sound_src": "File:Hen announcing shes lain an egg.ogg"
     },
     {
      "id": "pato",
      "name": "Pato",
      "wiki": "Mallard",
-     "name_de": "Ente"
+     "name_de": "Ente",
+     "sound_src": "File:Anas platyrhynchos - Mallard XC518422.mp3"
     },
     {
      "id": "coelho",
@@ -64,91 +72,106 @@
      "id": "leao",
      "name": "Leão",
      "wiki": "Lion",
-     "name_de": "Löwe"
+     "name_de": "Löwe",
+     "sound_src": "File:Lionroar.wav"
     },
     {
      "id": "elefante",
      "name": "Elefante",
      "wiki": "African bush elephant",
-     "name_de": "Elefant"
+     "name_de": "Elefant",
+     "sound_src": "File:Elephant sound effect.wav"
     },
     {
      "id": "girafa",
      "name": "Girafa",
      "wiki": "Giraffe",
-     "name_de": "Giraffe"
+     "name_de": "Giraffe",
+     "sound_src": "File:Giraffe Hum.oga"
     },
     {
      "id": "zebra",
      "name": "Zebra",
      "wiki": "Plains zebra",
-     "name_de": "Zebra"
+     "name_de": "Zebra",
+     "sound_src": "File:Grévys zebra (Sound Effects).ogg"
     },
     {
      "id": "macaco",
      "name": "Macaco",
      "wiki": "Chimpanzee",
-     "name_de": "Affe"
+     "name_de": "Affe",
+     "sound_src": "File:Pant-hoot call made by a male chimpanzee.ogg"
     },
     {
      "id": "urso",
      "name": "Urso",
      "wiki": "Brown bear",
-     "name_de": "Bär"
+     "name_de": "Bär",
+     "sound_src": "File:Yellowstone sound library - Grizzly Bear vocalizations - 001.mp3"
     },
     {
      "id": "pinguim",
      "name": "Pinguim",
      "wiki": "Emperor penguin",
-     "name_de": "Pinguin"
+     "name_de": "Pinguin",
+     "sound_src": "File:King Penguin Rookery Audio.oga"
     },
     {
      "id": "coruja",
      "name": "Coruja",
      "wiki": "Barn owl",
-     "name_de": "Eule"
+     "name_de": "Eule",
+     "sound_src": "File:Strix aluco - Tawny Owl XC603209.mp3"
     },
     {
      "id": "passarinho",
      "name": "Passarinho",
      "wiki": "European robin",
-     "name_de": "Vogerl"
+     "name_de": "Vogerl",
+     "sound_src": "File:Erithacus rubecula - European Robin XC509375.mp3"
     },
     {
      "id": "peixe",
      "name": "Peixe",
      "wiki": "Amphiprioninae",
-     "name_de": "Fisch"
+     "name_de": "Fisch",
+     "sound_src": "File:Small sea waves at rocky beach.opus"
     },
     {
      "id": "tartaruga",
      "name": "Tartaruga",
      "wiki": "Green sea turtle",
-     "name_de": "Schildkröte"
+     "name_de": "Schildkröte",
+     "sound_src": "File:Sea waves.wav"
     },
     {
      "id": "sapo",
      "name": "Sapo",
      "wiki": "Common frog",
-     "name_de": "Frosch"
+     "name_de": "Frosch",
+     "sound_src": "File:Grasfrosch Paarungsrufe.OGG"
     },
     {
      "id": "borboleta",
      "name": "Borboleta",
      "wiki": "Monarch butterfly",
-     "name_de": "Schmetterling"
+     "name_de": "Schmetterling",
+     "sound_src": "File:Birds forest.ogg"
     },
     {
      "id": "abelha",
      "name": "Abelha",
      "wiki": "Western honey bee",
-     "name_de": "Biene"
+     "name_de": "Biene",
+     "sound_src": "File:Bee buzzing sound (animal noises).opus"
     },
     {
      "id": "golfinho",
      "name": "Golfinho",
      "wiki": "Common bottlenose dolphin",
-     "name_de": "Delfin"
+     "name_de": "Delfin",
+     "sound_src": "File:161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav"
     }
    ],
    "name_de": "Tiere"
@@ -304,62 +327,72 @@
      "id": "carro",
      "name": "Carro",
      "wiki": "Car",
-     "name_de": "Auto"
+     "name_de": "Auto",
+     "sound_src": "File:Car Horn.wav"
     },
     {
      "id": "onibus",
      "name": "Ônibus",
      "wiki": "Bus",
-     "name_de": "Bus"
+     "name_de": "Bus",
+     "sound_src": "File:20180323-bus-munich.opus"
     },
     {
      "id": "trem",
      "name": "Trem",
      "wiki": "Train",
-     "name_de": "Zug"
+     "name_de": "Zug",
+     "sound_src": "File:Sound of American Train Horn Nathan Airchime K5LA.ogg"
     },
     {
      "id": "aviao",
      "name": "Avião",
      "wiki": "Airliner",
-     "name_de": "Flugzeug"
+     "name_de": "Flugzeug",
+     "sound_src": "File:Jet airliner overhead.ogg"
     },
     {
      "id": "barco",
      "name": "Barco",
      "wiki": "Sailboat",
      "name_de": "Boot",
-     "file": "File:Hunter 260 sailboat Sea Esta 1246.jpg"
+     "file": "File:Hunter 260 sailboat Sea Esta 1246.jpg",
+     "sound_src": "File:Small sea waves at rocky beach.opus"
     },
     {
      "id": "bicicleta",
      "name": "Bicicleta",
      "wiki": "Bicycle",
-     "name_de": "Radl"
+     "name_de": "Radl",
+     "sound_src": "File:Bicycle-bell.wav"
     },
     {
      "id": "trator",
      "name": "Trator",
      "wiki": "Tractor",
-     "name_de": "Traktor"
+     "name_de": "Traktor",
+     "sound_src": "File:WWS TractorUrsusC328driving.ogg"
     },
     {
      "id": "bombeiros",
      "name": "Caminhão de bombeiros",
      "wiki": "Fire engine",
-     "name_de": "Feuerwehrauto"
+     "name_de": "Feuerwehrauto",
+     "sound_src": "File:WWS Fireenginesiren.ogg"
     },
     {
      "id": "helicoptero",
      "name": "Helicóptero",
      "wiki": "Helicopter",
-     "name_de": "Hubschrauber"
+     "name_de": "Hubschrauber",
+     "sound_src": "File:Helicopter flying overhead.wav"
     },
     {
      "id": "foguete",
      "name": "Foguete",
      "wiki": "Rocket",
-     "name_de": "Rakete"
+     "name_de": "Rakete",
+     "sound_src": "File:Artemis II Live Launch Coverage - Pad Camera Site 4 (KSC-20260401-AU-LMM01-0001-Artemis II Live Launch Coverage Pad Camera Site 4).wav"
     }
    ],
    "name_de": "Fahrzeuge"
