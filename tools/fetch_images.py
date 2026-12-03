@@ -10,13 +10,13 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "aero-build/1.0 (https://github.com/jodmoreira/aero)"}
 
-def get(url, tries=8):
+def get(url, tries=12):
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return r.read()
         except Exception as e:
-            print("  retry", e, file=sys.stderr, flush=True); time.sleep(30 + 30 * i)
+            print("  retry", e, file=sys.stderr, flush=True); time.sleep(600)
     raise RuntimeError(url)
 
 def api(base, **params):
