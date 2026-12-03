@@ -1,5 +1,6 @@
-"""Lista vídeos candidatos no Wikimedia Commons (para escolher manualmente).
-Uso: python3 tools/search_videos.py "lion" "house cat" ...
+"""Lista sons ou vídeos candidatos no Wikimedia Commons (para escolher manualmente).
+Uso: python3 tools/search_commons.py audio "lion roar" "cow moo" ...
+     python3 tools/search_commons.py video "lion" "house cat" ...
 """
 import json, sys, time, urllib.parse, urllib.request
 UA = {"User-Agent": "aero-build/1.0 (https://github.com/jodmoreira/aero)"}
@@ -12,8 +13,9 @@ def api(**p):
                 return json.loads(r.read())
         except Exception as e:
             print("  retry", e, file=sys.stderr); time.sleep(20 + 20 * i)
-for q in sys.argv[1:]:
-    d = api(generator="search", gsrnamespace="6", gsrlimit="12", gsrsearch=f"filetype:video {q}",
+kind = sys.argv[1]
+for q in sys.argv[2:]:
+    d = api(generator="search", gsrnamespace="6", gsrlimit="12", gsrsearch=f"filetype:{kind} {q}",
             prop="imageinfo", iiprop="size|mime")
     print(f"## {q}")
     for pg in sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0)):
