@@ -187,7 +187,8 @@
      "id": "uva",
      "name": "Uva",
      "wiki": "Grape",
-     "name_de": "Weintraube"
+     "name_de": "Weintraube",
+     "file": "File:Red grapes 2.jpg"
     },
     {
      "id": "melancia",
@@ -217,7 +218,8 @@
      "id": "kiwi",
      "name": "Kiwi",
      "wiki": "Kiwifruit",
-     "name_de": "Kiwi"
+     "name_de": "Kiwi",
+     "file": "File:Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg"
     }
    ],
    "name_de": "Obst"
@@ -250,7 +252,8 @@
      "id": "milho",
      "name": "Milho",
      "wiki": "Maize",
-     "name_de": "Kukuruz"
+     "name_de": "Kukuruz",
+     "file": "File:Yellow Corn on the Cob (35115370841).jpg"
     },
     {
      "id": "abobora",
@@ -325,7 +328,8 @@
      "id": "barco",
      "name": "Barco",
      "wiki": "Sailboat",
-     "name_de": "Boot"
+     "name_de": "Boot",
+     "file": "File:Hunter 260 sailboat Sea Esta 1246.jpg"
     },
     {
      "id": "bicicleta",
