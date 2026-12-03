@@ -1,5 +1,5 @@
-// Service worker: deixa o app funcionando sem internet (fotos ficam guardadas no aparelho).
-const CACHE = 'aero-v2';
+// Service worker: deixa o app funcionando sem internet (fotos e sons ficam guardados no aparelho).
+const CACHE = 'aero-v3';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'content.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
@@ -10,7 +10,7 @@ self.addEventListener('install', (e) => {
     try {
       const data = await (await fetch('content.json', { cache: 'no-store' })).json();
       const imgs = [];
-      data.categories.forEach((cat) => cat.items.forEach((it) => !it.hex && imgs.push(`img/${cat.id}/${it.id}.jpg`)));
+      data.categories.forEach((cat) => cat.items.forEach((it) => { if (!it.hex) imgs.push(`img/${cat.id}/${it.id}.jpg`); if (it.sound) imgs.push(it.sound); }));
       await Promise.allSettled(imgs.map((u) => c.add(u)));
     } catch (_) {}
     self.skipWaiting();
@@ -29,8 +29,8 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
   if (url.pathname.includes('/vid/') || req.headers.has('range')) return; // vídeos direto da rede
-  if (url.pathname.includes('/img/')) {
-    // fotos: primeiro do cache
+  if (url.pathname.includes('/img/') || url.pathname.includes('/snd/')) {
+    // fotos e sons: primeiro do cache
     e.respondWith(caches.match(req).then((r) => r || fetch(req).then((res) => {
       const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); return res;
     })));

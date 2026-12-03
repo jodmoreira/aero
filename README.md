@@ -36,7 +36,7 @@ O conteúdo fica em [`content.json`](content.json). Todo o app existe em **portu
 python3 tools/fetch_images.py <id>      # baixa a foto e atualiza credits.json
 ```
 
-Fotos e vídeos são do [Wikimedia Commons](https://commons.wikimedia.org/), sob licenças livres — veja [créditos](credits.html).
+Fotos, sons e vídeos são do [Wikimedia Commons](https://commons.wikimedia.org/), sob licenças livres — veja [créditos](credits.html).
 
 ## Rodando localmente
 
@@ -77,4 +77,4 @@ Nach dem ersten Öffnen sind die Fotos am Handy gespeichert und die App funktion
 
 ### Inhalte
 
-Die Inhalte stehen in [`content.json`](content.json). Jeder Eintrag hat `name` (Portugiesisch), `name_de` (österreichisches Deutsch: Paradeiser, Erdapfel, Kukuruz …). Neue Inhalte immer in beiden Sprachen eintragen. Fotos und Videos stammen von [Wikimedia Commons](https://commons.wikimedia.org/) unter freien Lizenzen — siehe [Bildnachweise](credits.html).
+Die Inhalte stehen in [`content.json`](content.json). Jeder Eintrag hat `name` (Portugiesisch), `name_de` (österreichisches Deutsch: Paradeiser, Erdapfel, Kukuruz …). Neue Inhalte immer in beiden Sprachen eintragen. Fotos, Geräusche und Videos stammen von [Wikimedia Commons](https://commons.wikimedia.org/) unter freien Lizenzen — siehe [Bildnachweise](credits.html).
