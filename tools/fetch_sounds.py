@@ -87,6 +87,13 @@ def main(only):
                     cut(src, it, out, info, p["title"], credits)
             time.sleep(1)
         time.sleep(3)
+    for cat in data["categories"]:  # "sound" só para quem tem arquivo pronto
+        for it in cat["items"]:
+            f = f"snd/{it['id']}.mp3"
+            if it.get("sound_src") and (ROOT / f).exists():
+                it["sound"] = f
+            else:
+                it.pop("sound", None); credits.pop(f, None)
     (ROOT / "content.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     cpath.write_text(json.dumps(credits, ensure_ascii=False, indent=1))
 
