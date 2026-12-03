@@ -14,12 +14,12 @@ Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais
 
 Na tela da foto:
 
-- **Tocar na foto** → o nome é falado em voz alta (com um som, tipo "Au au!") e a foto pula.
+- **Tocar na foto** → toca o som de verdade (latido, mugido, mar, floresta, trem…) e a foto pula. Itens sem gravação fazem um "plim" suave. O app não usa a voz do celular.
 - **Arrastar para o lado** ou usar as setas ‹ › → próxima / anterior.
 - **▶ vermelho** → vídeo daquele animal.
 - **🏠** → precisa **segurar 1 segundo** para voltar ao menu (assim a criança não sai sem querer).
 
-Na tela inicial há a opção **Modo noite** (tela mais escura e quente) e para ligar/desligar a voz.
+Na tela inicial há a opção **Modo noite** (tela mais escura e quente) e para ligar/desligar os sons.
 
 ### Para a criança não sair do app
 
@@ -30,7 +30,7 @@ Depois do primeiro acesso, as fotos ficam guardadas no aparelho e o app funciona
 
 ## Conteúdo
 
-O conteúdo fica em [`content.json`](content.json). Todo o app existe em **português do Brasil** e **alemão austríaco** (na tela inicial: 🇧🇷, 🇦🇹 ou os dois). Para adicionar um item, inclua uma linha com `id`, `name` / `name_de` (nome em português / alemão austríaco), `say` / `say_de` (o que a voz fala depois do nome) e `wiki` (título do artigo na Wikipedia em inglês, de onde vem a foto) e rode:
+O conteúdo fica em [`content.json`](content.json). Todo o app existe em **português do Brasil** e **alemão austríaco** (na tela inicial: 🇧🇷, 🇦🇹 ou os dois). Para adicionar um item, inclua uma linha com `id`, `name` / `name_de` (nome em português / alemão austríaco), `sound` (opcional: arquivo de som em `snd/`) e `wiki` (título do artigo na Wikipedia em inglês, de onde vem a foto) e rode:
 
 ```sh
 python3 tools/fetch_images.py <id>      # baixa a foto e atualiza credits.json
@@ -49,7 +49,7 @@ python3 -m http.server 8000
 
 ## 🇦🇹 Deutsch
 
-Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos) von Tieren, Obst, Gemüse, Fahrzeugen und Farben zu zeigen — fürs Handy gemacht, zum Anschauen im Bett, ohne Ablenkung. Die ganze App gibt es auf **Portugiesisch (Brasilien)** und **Deutsch (Österreich)**; auf der Startseite wählt man 🇧🇷, 🇦🇹 oder beide (dann werden die Namen in beiden Sprachen angezeigt und vorgelesen).
+Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos) von Tieren, Obst, Gemüse, Fahrzeugen und Farben zu zeigen — fürs Handy gemacht, zum Anschauen im Bett, ohne Ablenkung. Die ganze App gibt es auf **Portugiesisch (Brasilien)** und **Deutsch (Österreich)**; auf der Startseite wählt man 🇧🇷, 🇦🇹 oder beide (dann stehen die Namen in beiden Sprachen da).
 
 ### So geht's
 
@@ -61,12 +61,12 @@ Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos
 
 Beim Foto:
 
-- **Aufs Foto tippen** → der Name wird vorgelesen (mit einem Geräusch, z. B. „Wau wau!“) und das Foto hüpft.
+- **Aufs Foto tippen** → ein echtes Geräusch ertönt (Bellen, Muhen, Meer, Wald, Zug …) und das Foto hüpft. Einträge ohne Aufnahme machen ein sanftes „Pling“. Die App verwendet keine Computerstimme.
 - **Zur Seite wischen** oder die Pfeile ‹ › → nächstes / voriges Bild.
 - **Roter ▶-Knopf** → Video zu diesem Tier.
 - **🏠** → **1 Sekunde gedrückt halten**, um zurück ins Menü zu kommen (damit das Kind nicht aus Versehen rauskommt).
 
-Auf der Startseite gibt es den **Nachtmodus** (dunkler, wärmerer Bildschirm) und einen Schalter fürs Vorlesen.
+Auf der Startseite gibt es den **Nachtmodus** (dunkler, wärmerer Bildschirm) und einen Schalter für die Geräusche.
 
 ### Damit das Kind die App nicht verlassen kann
 
@@ -77,4 +77,4 @@ Nach dem ersten Öffnen sind die Fotos am Handy gespeichert und die App funktion
 
 ### Inhalte
 
-Die Inhalte stehen in [`content.json`](content.json). Jeder Eintrag hat `name`/`say` (Portugiesisch) und `name_de`/`say_de` (österreichisches Deutsch: Paradeiser, Erdapfel, Kukuruz …). Neue Inhalte immer in beiden Sprachen eintragen. Fotos und Videos stammen von [Wikimedia Commons](https://commons.wikimedia.org/) unter freien Lizenzen — siehe [Bildnachweise](credits.html).
+Die Inhalte stehen in [`content.json`](content.json). Jeder Eintrag hat `name` (Portugiesisch), `name_de` (österreichisches Deutsch: Paradeiser, Erdapfel, Kukuruz …). Neue Inhalte immer in beiden Sprachen eintragen. Fotos und Videos stammen von [Wikimedia Commons](https://commons.wikimedia.org/) unter freien Lizenzen — siehe [Bildnachweise](credits.html).

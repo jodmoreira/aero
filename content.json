@@ -9,194 +9,146 @@
     {
      "id": "cachorro",
      "name": "Cachorro",
-     "say": "Au au!",
      "wiki": "Dog",
-     "name_de": "Hund",
-     "say_de": "Wau wau!"
+     "name_de": "Hund"
     },
     {
      "id": "gato",
      "name": "Gato",
-     "say": "Miau!",
      "wiki": "Cat",
-     "name_de": "Katze",
-     "say_de": "Miau!"
+     "name_de": "Katze"
     },
     {
      "id": "vaca",
      "name": "Vaca",
-     "say": "Muuu!",
      "wiki": "Cattle",
-     "name_de": "Kuh",
-     "say_de": "Muuuh!"
+     "name_de": "Kuh"
     },
     {
      "id": "cavalo",
      "name": "Cavalo",
-     "say": "Iiirrí!",
      "wiki": "Horse",
-     "name_de": "Pferd",
-     "say_de": "Hüüü!"
+     "name_de": "Pferd"
     },
     {
      "id": "porco",
      "name": "Porco",
-     "say": "Óinc óinc!",
      "wiki": "Domestic pig",
-     "name_de": "Schwein",
-     "say_de": "Oink oink!"
+     "name_de": "Schwein"
     },
     {
      "id": "ovelha",
      "name": "Ovelha",
-     "say": "Méééé!",
      "wiki": "Sheep",
-     "name_de": "Schaf",
-     "say_de": "Määäh!"
+     "name_de": "Schaf"
     },
     {
      "id": "galinha",
      "name": "Galinha",
-     "say": "Có có có!",
      "wiki": "Chicken",
-     "name_de": "Henne",
-     "say_de": "Gack gack gack!"
+     "name_de": "Henne"
     },
     {
      "id": "pato",
      "name": "Pato",
-     "say": "Quá quá!",
      "wiki": "Mallard",
-     "name_de": "Ente",
-     "say_de": "Quak quak!"
+     "name_de": "Ente"
     },
     {
      "id": "coelho",
      "name": "Coelho",
-     "say": "Pula, pula!",
      "wiki": "European rabbit",
-     "name_de": "Hase",
-     "say_de": "Hoppel, hoppel!"
+     "name_de": "Hase"
     },
     {
      "id": "leao",
      "name": "Leão",
-     "say": "Roaaar!",
      "wiki": "Lion",
-     "name_de": "Löwe",
-     "say_de": "Roaaar!"
+     "name_de": "Löwe"
     },
     {
      "id": "elefante",
      "name": "Elefante",
-     "say": "Fuuum!",
      "wiki": "African bush elephant",
-     "name_de": "Elefant",
-     "say_de": "Törööö!"
+     "name_de": "Elefant"
     },
     {
      "id": "girafa",
      "name": "Girafa",
-     "say": "Que pescoço comprido!",
      "wiki": "Giraffe",
-     "name_de": "Giraffe",
-     "say_de": "So ein langer Hals!"
+     "name_de": "Giraffe"
     },
     {
      "id": "zebra",
      "name": "Zebra",
-     "say": "Listrinhas!",
      "wiki": "Plains zebra",
-     "name_de": "Zebra",
-     "say_de": "Lauter Streifen!"
+     "name_de": "Zebra"
     },
     {
      "id": "macaco",
      "name": "Macaco",
-     "say": "Uh uh ah ah!",
      "wiki": "Chimpanzee",
-     "name_de": "Affe",
-     "say_de": "U u a a!"
+     "name_de": "Affe"
     },
     {
      "id": "urso",
      "name": "Urso",
-     "say": "Grrr!",
      "wiki": "Brown bear",
-     "name_de": "Bär",
-     "say_de": "Brumm brumm!"
+     "name_de": "Bär"
     },
     {
      "id": "pinguim",
      "name": "Pinguim",
-     "say": "Anda balançando!",
      "wiki": "Emperor penguin",
-     "name_de": "Pinguin",
-     "say_de": "Watschel, watschel!"
+     "name_de": "Pinguin"
     },
     {
      "id": "coruja",
      "name": "Coruja",
-     "say": "Uh uuh!",
      "wiki": "Barn owl",
-     "name_de": "Eule",
-     "say_de": "Huhu!"
+     "name_de": "Eule"
     },
     {
      "id": "passarinho",
      "name": "Passarinho",
-     "say": "Piu piu!",
      "wiki": "European robin",
-     "name_de": "Vogerl",
-     "say_de": "Piep piep!"
+     "name_de": "Vogerl"
     },
     {
      "id": "peixe",
      "name": "Peixe",
-     "say": "Glub glub!",
      "wiki": "Amphiprioninae",
-     "name_de": "Fisch",
-     "say_de": "Blub blub!"
+     "name_de": "Fisch"
     },
     {
      "id": "tartaruga",
      "name": "Tartaruga",
-     "say": "Devagarinho!",
      "wiki": "Green sea turtle",
-     "name_de": "Schildkröte",
-     "say_de": "Ganz langsam!"
+     "name_de": "Schildkröte"
     },
     {
      "id": "sapo",
      "name": "Sapo",
-     "say": "Croc croc!",
      "wiki": "Common frog",
-     "name_de": "Frosch",
-     "say_de": "Quak quak!"
+     "name_de": "Frosch"
     },
     {
      "id": "borboleta",
      "name": "Borboleta",
-     "say": "Voa, voa!",
      "wiki": "Monarch butterfly",
-     "name_de": "Schmetterling",
-     "say_de": "Flieg, flieg!"
+     "name_de": "Schmetterling"
     },
     {
      "id": "abelha",
      "name": "Abelha",
-     "say": "Zzzzz!",
      "wiki": "Western honey bee",
-     "name_de": "Biene",
-     "say_de": "Summ summ!"
+     "name_de": "Biene"
     },
     {
      "id": "golfinho",
      "name": "Golfinho",
-     "say": "Ii ii ii!",
      "wiki": "Common bottlenose dolphin",
-     "name_de": "Delfin",
-     "say_de": "Iii iii!"
+     "name_de": "Delfin"
     }
    ],
    "name_de": "Tiere"
@@ -210,82 +162,62 @@
     {
      "id": "maca",
      "name": "Maçã",
-     "say": "Vermelhinha!",
      "wiki": "Apple",
-     "name_de": "Apfel",
-     "say_de": "Schön rot!"
+     "name_de": "Apfel"
     },
     {
      "id": "banana",
      "name": "Banana",
-     "say": "Amarelinha!",
      "wiki": "Banana",
-     "name_de": "Banane",
-     "say_de": "Schön gelb!"
+     "name_de": "Banane"
     },
     {
      "id": "morango",
      "name": "Morango",
-     "say": "Hummm!",
      "wiki": "Strawberry",
-     "name_de": "Erdbeere",
-     "say_de": "Mmmh!"
+     "name_de": "Erdbeere"
     },
     {
      "id": "laranja",
      "name": "Laranja",
-     "say": "Suquinho!",
      "wiki": "Orange (fruit)",
-     "name_de": "Orange",
-     "say_de": "So saftig!"
+     "name_de": "Orange"
     },
     {
      "id": "uva",
      "name": "Uva",
-     "say": "Bolinhas!",
      "wiki": "Grape",
-     "name_de": "Weintraube",
-     "say_de": "Lauter Kugerln!"
+     "name_de": "Weintraube"
     },
     {
      "id": "melancia",
      "name": "Melancia",
-     "say": "Que grandona!",
      "wiki": "Watermelon",
-     "name_de": "Wassermelone",
-     "say_de": "So groß!"
+     "name_de": "Wassermelone"
     },
     {
      "id": "abacaxi",
      "name": "Abacaxi",
-     "say": "Tem coroa!",
      "wiki": "Pineapple",
-     "name_de": "Ananas",
-     "say_de": "Sie hat eine Krone!"
+     "name_de": "Ananas"
     },
     {
      "id": "pera",
      "name": "Pera",
-     "say": "Hummm!",
      "wiki": "Pear",
-     "name_de": "Birne",
-     "say_de": "Mmmh!"
+     "name_de": "Birne"
     },
     {
      "id": "mirtilo",
      "name": "Mirtilo",
-     "say": "Azulzinho!",
      "wiki": "Blueberry",
-     "name_de": "Heidelbeere",
-     "say_de": "Ganz blau!"
+     "name_de": "Heidelbeere"
     },
     {
      "id": "kiwi",
      "name": "Kiwi",
-     "say": "Peludinho!",
      "wiki": "Kiwifruit",
-     "name_de": "Kiwi",
-     "say_de": "Ein bisserl haarig!"
+     "name_de": "Kiwi"
     }
    ],
    "name_de": "Obst"
@@ -299,82 +231,62 @@
     {
      "id": "cenoura",
      "name": "Cenoura",
-     "say": "Laranjinha!",
      "wiki": "Carrot",
-     "name_de": "Karotte",
-     "say_de": "Schön orange!"
+     "name_de": "Karotte"
     },
     {
      "id": "tomate",
      "name": "Tomate",
-     "say": "Redondinho!",
      "wiki": "Tomato",
-     "name_de": "Paradeiser",
-     "say_de": "Schön rund!"
+     "name_de": "Paradeiser"
     },
     {
      "id": "brocolis",
      "name": "Brócolis",
-     "say": "Parece uma arvorezinha!",
      "wiki": "Broccoli",
-     "name_de": "Brokkoli",
-     "say_de": "Wie ein kleiner Baum!"
+     "name_de": "Brokkoli"
     },
     {
      "id": "milho",
      "name": "Milho",
-     "say": "Amarelinho!",
      "wiki": "Maize",
-     "name_de": "Kukuruz",
-     "say_de": "Schön gelb!"
+     "name_de": "Kukuruz"
     },
     {
      "id": "abobora",
      "name": "Abóbora",
-     "say": "Que grandona!",
      "wiki": "Pumpkin",
-     "name_de": "Kürbis",
-     "say_de": "So groß!"
+     "name_de": "Kürbis"
     },
     {
      "id": "batata",
      "name": "Batata",
-     "say": "Batatinha!",
      "wiki": "Potato",
-     "name_de": "Erdapfel",
-     "say_de": "Mmmh!"
+     "name_de": "Erdapfel"
     },
     {
      "id": "pepino",
      "name": "Pepino",
-     "say": "Verdinho!",
      "wiki": "Cucumber",
-     "name_de": "Gurke",
-     "say_de": "Schön grün!"
+     "name_de": "Gurke"
     },
     {
      "id": "ervilha",
      "name": "Ervilha",
-     "say": "Bolinhas verdes!",
      "wiki": "Pea",
-     "name_de": "Erbsen",
-     "say_de": "Grüne Kugerln!"
+     "name_de": "Erbsen"
     },
     {
      "id": "pimentao",
      "name": "Pimentão",
-     "say": "Colorido!",
      "wiki": "Bell pepper",
-     "name_de": "Paprika",
-     "say_de": "So bunt!"
+     "name_de": "Paprika"
     },
     {
      "id": "abacate",
      "name": "Abacate",
-     "say": "Tem um caroço!",
      "wiki": "Avocado",
-     "name_de": "Avocado",
-     "say_de": "Mit einem großen Kern!"
+     "name_de": "Avocado"
     }
    ],
    "name_de": "Gemüse"
@@ -388,82 +300,62 @@
     {
      "id": "carro",
      "name": "Carro",
-     "say": "Bi bi!",
      "wiki": "Car",
-     "name_de": "Auto",
-     "say_de": "Tüt tüt!"
+     "name_de": "Auto"
     },
     {
      "id": "onibus",
      "name": "Ônibus",
-     "say": "Leva muita gente!",
      "wiki": "Bus",
-     "name_de": "Bus",
-     "say_de": "Da fahren viele mit!"
+     "name_de": "Bus"
     },
     {
      "id": "trem",
      "name": "Trem",
-     "say": "Piuíí! Tchu tchu!",
      "wiki": "Train",
-     "name_de": "Zug",
-     "say_de": "Tschu tschu!"
+     "name_de": "Zug"
     },
     {
      "id": "aviao",
      "name": "Avião",
-     "say": "Vuuum! Lá no céu!",
      "wiki": "Airliner",
-     "name_de": "Flugzeug",
-     "say_de": "Hoch oben im Himmel!"
+     "name_de": "Flugzeug"
     },
     {
      "id": "barco",
      "name": "Barco",
-     "say": "Na água!",
      "wiki": "Sailboat",
-     "name_de": "Boot",
-     "say_de": "Auf dem Wasser!"
+     "name_de": "Boot"
     },
     {
      "id": "bicicleta",
      "name": "Bicicleta",
-     "say": "Trim trim!",
      "wiki": "Bicycle",
-     "name_de": "Radl",
-     "say_de": "Kling kling!"
+     "name_de": "Radl"
     },
     {
      "id": "trator",
      "name": "Trator",
-     "say": "Brum brum!",
      "wiki": "Tractor",
-     "name_de": "Traktor",
-     "say_de": "Brumm brumm!"
+     "name_de": "Traktor"
     },
     {
      "id": "bombeiros",
      "name": "Caminhão de bombeiros",
-     "say": "Uóóó uóóó!",
      "wiki": "Fire engine",
-     "name_de": "Feuerwehrauto",
-     "say_de": "Tatü tata!"
+     "name_de": "Feuerwehrauto"
     },
     {
      "id": "helicoptero",
      "name": "Helicóptero",
-     "say": "Tá tá tá tá!",
      "wiki": "Helicopter",
-     "name_de": "Hubschrauber",
-     "say_de": "Flapp flapp flapp!"
+     "name_de": "Hubschrauber"
     },
     {
      "id": "foguete",
      "name": "Foguete",
-     "say": "3, 2, 1... Já!",
      "wiki": "Rocket",
-     "name_de": "Rakete",
-     "say_de": "3, 2, 1... los!"
+     "name_de": "Rakete"
     }
    ],
    "name_de": "Fahrzeuge"
@@ -480,99 +372,77 @@
      "name": "Vermelho",
      "hex": "#e63946",
      "ex": "🍎🍓🚒",
-     "say": "Igual à maçã!",
-     "name_de": "Rot",
-     "say_de": "Wie der Apfel!"
+     "name_de": "Rot"
     },
     {
      "id": "laranja-cor",
      "name": "Laranja",
      "hex": "#fb8500",
      "ex": "🍊🥕🦊",
-     "say": "Igual à cenoura!",
-     "name_de": "Orange",
-     "say_de": "Wie die Karotte!"
+     "name_de": "Orange"
     },
     {
      "id": "amarelo",
      "name": "Amarelo",
      "hex": "#ffd60a",
      "ex": "🍌🌻🐥",
-     "say": "Igual ao sol!",
-     "name_de": "Gelb",
-     "say_de": "Wie die Sonne!"
+     "name_de": "Gelb"
     },
     {
      "id": "verde",
      "name": "Verde",
      "hex": "#2a9d4f",
      "ex": "🐸🥦🌳",
-     "say": "Igual ao sapo!",
-     "name_de": "Grün",
-     "say_de": "Wie der Frosch!"
+     "name_de": "Grün"
     },
     {
      "id": "azul",
      "name": "Azul",
      "hex": "#1d6fe0",
      "ex": "🐳🫐💧",
-     "say": "Igual ao céu!",
-     "name_de": "Blau",
-     "say_de": "Wie der Himmel!"
+     "name_de": "Blau"
     },
     {
      "id": "roxo",
      "name": "Roxo",
      "hex": "#7b2cbf",
      "ex": "🍇🍆🦄",
-     "say": "Igual à uva!",
-     "name_de": "Lila",
-     "say_de": "Wie die Trauben!"
+     "name_de": "Lila"
     },
     {
      "id": "rosa",
      "name": "Rosa",
      "hex": "#ff70a6",
      "ex": "🐷🌸🦩",
-     "say": "Igual ao porquinho!",
-     "name_de": "Rosa",
-     "say_de": "Wie das Schweinderl!"
+     "name_de": "Rosa"
     },
     {
      "id": "marrom",
      "name": "Marrom",
      "hex": "#7f4f24",
      "ex": "🐻🍫🌰",
-     "say": "Igual ao urso!",
-     "name_de": "Braun",
-     "say_de": "Wie der Bär!"
+     "name_de": "Braun"
     },
     {
      "id": "preto",
      "name": "Preto",
      "hex": "#111111",
      "ex": "🐈‍⬛🎱🐧",
-     "say": "Igual à noite!",
-     "name_de": "Schwarz",
-     "say_de": "Wie die Nacht!"
+     "name_de": "Schwarz"
     },
     {
      "id": "branco",
      "name": "Branco",
      "hex": "#f4f4f4",
      "ex": "☁️🐑🥛",
-     "say": "Igual à nuvem!",
-     "name_de": "Weiß",
-     "say_de": "Wie die Wolke!"
+     "name_de": "Weiß"
     },
     {
      "id": "cinza",
      "name": "Cinza",
      "hex": "#8d99ae",
      "ex": "🐘🐭🪨",
-     "say": "Igual ao elefante!",
-     "name_de": "Grau",
-     "say_de": "Wie der Elefant!"
+     "name_de": "Grau"
     }
    ],
    "name_de": "Farben"

@@ -14,35 +14,35 @@
   // ---------- Textos (pt-BR / de-AT) ----------
   const T = {
     pt: {
-      go: 'Começar', speak: 'Falar os nomes', night: 'Modo noite (tela mais escura)',
+      go: 'Começar', sound: 'Sons (bichos, mar, floresta…)', night: 'Modo noite (tela mais escura)',
       ios: '<b>iPhone:</b> para tela cheia de verdade, toque em <b>Compartilhar</b> ⬆️ → <b>Adicionar à Tela de Início</b> e abra pelo ícone.',
       iosGuided: 'Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).',
       android: '<b>Android:</b> no menu ⋮ do navegador, use <b>Instalar app</b> / <b>Adicionar à tela inicial</b>. Para a criança não sair do app, ative a <b>Fixação de app</b> (Configurações → Segurança → Fixar app).',
       hold: 'Para voltar ao menu: <b>segure</b> o botão 🏠 por 1 segundo.',
-      credits: 'Créditos das fotos e vídeos', hello: 'Vamos brincar!', videos: 'Vídeos',
+      credits: 'Créditos das fotos, sons e vídeos', videos: 'Vídeos',
     },
     de: {
-      go: 'Los geht’s', speak: 'Namen vorlesen', night: 'Nachtmodus (dunklerer Bildschirm)',
+      go: 'Los geht’s', sound: 'Geräusche (Tiere, Meer, Wald …)', night: 'Nachtmodus (dunklerer Bildschirm)',
       ios: '<b>iPhone:</b> Für echten Vollbildmodus auf <b>Teilen</b> ⬆️ → <b>Zum Home-Bildschirm</b> tippen und die App über das Symbol öffnen.',
       iosGuided: 'Damit das Kind die App nicht verlassen kann: <b>Geführter Zugriff</b> (Einstellungen → Bedienungshilfen → Geführter Zugriff; dann 3× die Seitentaste drücken).',
       android: '<b>Android:</b> im Browser-Menü ⋮ <b>App installieren</b> / <b>Zum Startbildschirm hinzufügen</b>. Damit das Kind die App nicht verlassen kann: <b>App anpinnen</b> (Einstellungen → Sicherheit → App anpinnen).',
       hold: 'Zurück zum Menü: den 🏠-Knopf 1 Sekunde lang <b>gedrückt halten</b>.',
-      credits: 'Bildnachweise der Fotos und Videos', hello: 'Spielen wir!', videos: 'Videos',
+      credits: 'Nachweise für Fotos, Geräusche und Videos', videos: 'Videos',
     },
   };
 
   // ---------- Preferências / Einstellungen ----------
   const defLang = /^de/i.test(navigator.language) ? 'de' : 'pt';
-  const prefs = Object.assign({ speak: true, night: false, lang: defLang },
+  const prefs = Object.assign({ sound: true, night: false, lang: defLang },
     JSON.parse(localStorage.getItem('prefs') || '{}'));
-  const optSpeak = $('#optSpeak'), optNight = $('#optNight');
-  optSpeak.checked = prefs.speak; optNight.checked = prefs.night;
+  const optSound = $('#optSound'), optNight = $('#optNight');
+  optSound.checked = prefs.sound; optNight.checked = prefs.night;
   const savePrefs = () => {
-    prefs.speak = optSpeak.checked; prefs.night = optNight.checked;
+    prefs.sound = optSound.checked; prefs.night = optNight.checked;
     localStorage.setItem('prefs', JSON.stringify(prefs));
     document.body.classList.toggle('night', prefs.night);
   };
-  optSpeak.onchange = optNight.onchange = savePrefs;
+  optSound.onchange = optNight.onchange = savePrefs;
   document.body.classList.toggle('night', prefs.night);
 
   // idioma da interface: em "ambos", textos de ajuda aparecem nos dois
@@ -51,7 +51,7 @@
     document.documentElement.lang = prefs.lang === 'de' ? 'de-AT' : 'pt-BR';
     document.querySelectorAll('[data-t]').forEach((el) => {
       const k = el.dataset.t;
-      el.innerHTML = k === 'go' || k === 'speak' || k === 'night' || k === 'credits'
+      el.innerHTML = k === 'go' || k === 'sound' || k === 'night' || k === 'credits'
         ? langs().map((l) => T[l][k]).join(' · ') + (k === 'go' ? ' ▶' : '')
         : langs().map((l) => T[l][k]).join('<br><br>');
     });
@@ -95,42 +95,53 @@
   }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !screens.start.classList.contains('active')) keepAwake(); });
 
-  // ---------- Voz / Stimme ----------
-  const voices = { pt: null, de: null };
-  function pickVoice() {
-    const vs = speechSynthesis.getVoices();
-    voices.pt = vs.find((v) => v.lang.replace('_', '-') === 'pt-BR' && /Luciana|Google|Francisca|Thalita/i.test(v.name)) ||
-                vs.find((v) => v.lang.replace('_', '-') === 'pt-BR') || vs.find((v) => /^pt/i.test(v.lang)) || null;
-    voices.de = vs.find((v) => v.lang.replace('_', '-') === 'de-AT') ||
-                vs.find((v) => v.lang.replace('_', '-') === 'de-DE' && /Anna|Google|Helena|Petra/i.test(v.name)) ||
-                vs.find((v) => /^de/i.test(v.lang)) || null;
+  // ---------- Sons / Geräusche ----------
+  // Sons gravados de verdade (animais, mar, floresta, veículos) — nada de voz sintetizada.
+  // Itens sem gravação tocam um "plim" suave gerado na hora.
+  const audio = new Audio();
+  audio.preload = 'auto';
+  let actx = null;
+  function unlockAudio() {
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended') actx.resume();
+      audio.src = 'snd/silence.mp3';
+      audio.play().catch(() => {});
+    } catch (_) {}
   }
-  if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  // parts: { pt: 'texto', de: 'Text' } — fala no(s) idioma(s) escolhido(s)
-  function speak(parts) {
-    if (!prefs.speak || !('speechSynthesis' in window)) return;
-    speechSynthesis.cancel();
-    langs().forEach((l) => {
-      if (!parts[l]) return;
-      const u = new SpeechSynthesisUtterance(parts[l]);
-      u.lang = l === 'de' ? 'de-AT' : 'pt-BR';
-      if (voices[l]) u.voice = voices[l];
-      u.rate = 0.85; u.pitch = 1.15;
-      speechSynthesis.speak(u);
+  function stopSound() { try { audio.pause(); } catch (_) {} }
+  function chime(it) {
+    if (!actx) return;
+    // tom diferente para cada item, sempre suave (pentatônica)
+    const notes = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.5];
+    let h = 0; for (const ch of it.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const f = notes[h % notes.length], t = actx.currentTime;
+    [1, 2].forEach((mult, k) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f * mult;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(k ? 0.04 : 0.18, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 1.2);
+      o.connect(g).connect(actx.destination); o.start(t); o.stop(t + 1.3);
     });
   }
-  const nameOf = (it) => ({ pt: it.name, de: it.name_de });
-  const sayOf = (it) => ({ pt: `${it.name}! ${it.say || ''}`, de: `${it.name_de}! ${it.say_de || ''}` });
+  function playSound(it) {
+    if (!prefs.sound) return;
+    stopSound();
+    if (it.sound) {
+      audio.src = it.sound; audio.currentTime = 0; audio.volume = 0.85;
+      audio.play().catch(() => chime(it));
+    } else chime(it);
+  }
 
   // ---------- Navegação entre telas ----------
   function show(name) {
     Object.entries(screens).forEach(([k, el]) => el.classList.toggle('active', k === name));
-    if (name !== 'viewer') stopVideo();
+    if (name !== 'viewer') { stopVideo(); stopSound(); }
   }
 
   $('#go').addEventListener('click', () => {
-    savePrefs(); goFullscreen(); keepAwake(); trapBack();
-    speak({ pt: T.pt.hello, de: T.de.hello });
+    savePrefs(); goFullscreen(); keepAwake(); trapBack(); unlockAudio();
     show('home');
   });
 
@@ -187,7 +198,7 @@
   // ---------- Visualizador ----------
   const imgUrl = (it) => `img/${it.cat}/${it.id}.jpg`;
   function render(announce) {
-    stopVideo();
+    stopVideo(); stopSound();
     const it = list[idx];
     stage.classList.toggle('color', !!it.hex);
     photo.classList.remove('in', 'bounce'); void photo.offsetWidth;
@@ -205,7 +216,7 @@
     // pré-carrega vizinhos
     [idx + 1, idx - 1].forEach((j) => { const n = list[(j + list.length) % list.length]; if (n && !n.hex) new Image().src = imgUrl(n); });
     if (autoVideo && it.video) playVideo();
-    else if (announce) speak(nameOf(it));
+    else if (announce) playSound(it);
   }
   function go(d) { idx = (idx + d + list.length) % list.length; render(true); }
 
@@ -214,13 +225,13 @@
     const el = it.hex ? ex : photo;
     el.classList.remove('bounce'); label.classList.remove('wiggle'); void el.offsetWidth;
     el.classList.add('bounce'); label.classList.add('wiggle');
-    speak(sayOf(it));
+    playSound(it);
   }
 
   function playVideo() {
     const it = list[idx];
     if (!it.video) return;
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    stopSound();
     video.src = it.video; video.currentTime = 0;
     stage.classList.add('playing');
     video.play().catch(() => stage.classList.remove('playing'));
@@ -230,12 +241,12 @@
     if (!video.paused) video.pause();
     video.removeAttribute('src'); video.load();
   }
-  video.addEventListener('ended', () => { stopVideo(); speak(nameOf(list[idx])); });
+  video.addEventListener('ended', () => { stopVideo(); });
   playBadge.addEventListener('click', (e) => { e.stopPropagation(); playVideo(); });
   $('#prev').addEventListener('click', () => go(-1));
   $('#next').addEventListener('click', () => go(1));
 
-  // Toque = fala o nome; arrastar para o lado = próximo/anterior
+  // Toque = toca o som; arrastar para o lado = próximo/anterior
   let sx = 0, sy = 0, st = 0, tracking = false;
   stage.addEventListener('pointerdown', (e) => {
     if (e.target === playBadge) return;
