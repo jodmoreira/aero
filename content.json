@@ -1,66 +1,446 @@
 {
  "categories": [
-  {"id": "animais", "name": "Animais", "emoji": "🐶", "color": "#ffb703", "items": [
-   {"id": "cachorro", "name": "Cachorro", "say": "Au au!", "wiki": "Dog"},
-   {"id": "gato", "name": "Gato", "say": "Miau!", "wiki": "Cat"},
-   {"id": "vaca", "name": "Vaca", "say": "Muuu!", "wiki": "Cattle"},
-   {"id": "cavalo", "name": "Cavalo", "say": "Iiirrí!", "wiki": "Horse"},
-   {"id": "porco", "name": "Porco", "say": "Óinc óinc!", "wiki": "Domestic pig"},
-   {"id": "ovelha", "name": "Ovelha", "say": "Méééé!", "wiki": "Sheep"},
-   {"id": "galinha", "name": "Galinha", "say": "Có có có!", "wiki": "Chicken"},
-   {"id": "pato", "name": "Pato", "say": "Quá quá!", "wiki": "Mallard"},
-   {"id": "coelho", "name": "Coelho", "say": "Pula, pula!", "wiki": "European rabbit"},
-   {"id": "leao", "name": "Leão", "say": "Roaaar!", "wiki": "Lion"},
-   {"id": "elefante", "name": "Elefante", "say": "Fuuum!", "wiki": "African bush elephant"},
-   {"id": "girafa", "name": "Girafa", "say": "Que pescoço comprido!", "wiki": "Giraffe"},
-   {"id": "zebra", "name": "Zebra", "say": "Listrinhas!", "wiki": "Plains zebra"},
-   {"id": "macaco", "name": "Macaco", "say": "Uh uh ah ah!", "wiki": "Chimpanzee"},
-   {"id": "urso", "name": "Urso", "say": "Grrr!", "wiki": "Brown bear"},
-   {"id": "pinguim", "name": "Pinguim", "say": "Anda balançando!", "wiki": "Emperor penguin"},
-   {"id": "coruja", "name": "Coruja", "say": "Uh uuh!", "wiki": "Barn owl"},
-   {"id": "passarinho", "name": "Passarinho", "say": "Piu piu!", "wiki": "European robin"},
-   {"id": "peixe", "name": "Peixe", "say": "Glub glub!", "wiki": "Amphiprioninae"},
-   {"id": "tartaruga", "name": "Tartaruga", "say": "Devagarinho!", "wiki": "Green sea turtle"},
-   {"id": "sapo", "name": "Sapo", "say": "Croc croc!", "wiki": "Common frog"},
-   {"id": "borboleta", "name": "Borboleta", "say": "Voa, voa!", "wiki": "Monarch butterfly"},
-   {"id": "abelha", "name": "Abelha", "say": "Zzzzz!", "wiki": "Western honey bee"},
-   {"id": "golfinho", "name": "Golfinho", "say": "Ii ii ii!", "wiki": "Common bottlenose dolphin"}
-  ]},
-  {"id": "frutas", "name": "Frutas", "emoji": "🍓", "color": "#ef476f", "items": [
-   {"id": "maca", "name": "Maçã", "say": "Vermelhinha!", "wiki": "Apple"},
-   {"id": "banana", "name": "Banana", "say": "Amarelinha!", "wiki": "Banana"},
-   {"id": "morango", "name": "Morango", "say": "Hummm!", "wiki": "Strawberry"},
-   {"id": "laranja", "name": "Laranja", "say": "Suquinho!", "wiki": "Orange (fruit)"},
-   {"id": "uva", "name": "Uva", "say": "Bolinhas!", "wiki": "Grape"},
-   {"id": "melancia", "name": "Melancia", "say": "Que grandona!", "wiki": "Watermelon"},
-   {"id": "abacaxi", "name": "Abacaxi", "say": "Tem coroa!", "wiki": "Pineapple"},
-   {"id": "pera", "name": "Pera", "say": "Hummm!", "wiki": "Pear"},
-   {"id": "mirtilo", "name": "Mirtilo", "say": "Azulzinho!", "wiki": "Blueberry"},
-   {"id": "kiwi", "name": "Kiwi", "say": "Peludinho!", "wiki": "Kiwifruit"}
-  ]},
-  {"id": "legumes", "name": "Legumes", "emoji": "🥕", "color": "#06d6a0", "items": [
-   {"id": "cenoura", "name": "Cenoura", "say": "Laranjinha!", "wiki": "Carrot"},
-   {"id": "tomate", "name": "Tomate", "say": "Redondinho!", "wiki": "Tomato"},
-   {"id": "brocolis", "name": "Brócolis", "say": "Parece uma arvorezinha!", "wiki": "Broccoli"},
-   {"id": "milho", "name": "Milho", "say": "Amarelinho!", "wiki": "Maize"},
-   {"id": "abobora", "name": "Abóbora", "say": "Que grandona!", "wiki": "Pumpkin"},
-   {"id": "batata", "name": "Batata", "say": "Batatinha!", "wiki": "Potato"},
-   {"id": "pepino", "name": "Pepino", "say": "Verdinho!", "wiki": "Cucumber"},
-   {"id": "ervilha", "name": "Ervilha", "say": "Bolinhas verdes!", "wiki": "Pea"},
-   {"id": "pimentao", "name": "Pimentão", "say": "Colorido!", "wiki": "Bell pepper"},
-   {"id": "abacate", "name": "Abacate", "say": "Tem um caroço!", "wiki": "Avocado"}
-  ]},
-  {"id": "veiculos", "name": "Veículos", "emoji": "🚗", "color": "#118ab2", "items": [
-   {"id": "carro", "name": "Carro", "say": "Bi bi!", "wiki": "Car"},
-   {"id": "onibus", "name": "Ônibus", "say": "Leva muita gente!", "wiki": "Bus"},
-   {"id": "trem", "name": "Trem", "say": "Piuíí! Tchu tchu!", "wiki": "Train"},
-   {"id": "aviao", "name": "Avião", "say": "Vuuum! Lá no céu!", "wiki": "Airliner"},
-   {"id": "barco", "name": "Barco", "say": "Na água!", "wiki": "Sailboat"},
-   {"id": "bicicleta", "name": "Bicicleta", "say": "Trim trim!", "wiki": "Bicycle"},
-   {"id": "trator", "name": "Trator", "say": "Brum brum!", "wiki": "Tractor"},
-   {"id": "bombeiros", "name": "Caminhão de bombeiros", "say": "Uóóó uóóó!", "wiki": "Fire engine"},
-   {"id": "helicoptero", "name": "Helicóptero", "say": "Tá tá tá tá!", "wiki": "Helicopter"},
-   {"id": "foguete", "name": "Foguete", "say": "3, 2, 1... Já!", "wiki": "Rocket"}
-  ]}
+  {
+   "id": "animais",
+   "name": "Animais",
+   "emoji": "🐶",
+   "color": "#ffb703",
+   "items": [
+    {
+     "id": "cachorro",
+     "name": "Cachorro",
+     "say": "Au au!",
+     "wiki": "Dog"
+    },
+    {
+     "id": "gato",
+     "name": "Gato",
+     "say": "Miau!",
+     "wiki": "Cat"
+    },
+    {
+     "id": "vaca",
+     "name": "Vaca",
+     "say": "Muuu!",
+     "wiki": "Cattle"
+    },
+    {
+     "id": "cavalo",
+     "name": "Cavalo",
+     "say": "Iiirrí!",
+     "wiki": "Horse"
+    },
+    {
+     "id": "porco",
+     "name": "Porco",
+     "say": "Óinc óinc!",
+     "wiki": "Domestic pig"
+    },
+    {
+     "id": "ovelha",
+     "name": "Ovelha",
+     "say": "Méééé!",
+     "wiki": "Sheep"
+    },
+    {
+     "id": "galinha",
+     "name": "Galinha",
+     "say": "Có có có!",
+     "wiki": "Chicken"
+    },
+    {
+     "id": "pato",
+     "name": "Pato",
+     "say": "Quá quá!",
+     "wiki": "Mallard"
+    },
+    {
+     "id": "coelho",
+     "name": "Coelho",
+     "say": "Pula, pula!",
+     "wiki": "European rabbit"
+    },
+    {
+     "id": "leao",
+     "name": "Leão",
+     "say": "Roaaar!",
+     "wiki": "Lion"
+    },
+    {
+     "id": "elefante",
+     "name": "Elefante",
+     "say": "Fuuum!",
+     "wiki": "African bush elephant"
+    },
+    {
+     "id": "girafa",
+     "name": "Girafa",
+     "say": "Que pescoço comprido!",
+     "wiki": "Giraffe"
+    },
+    {
+     "id": "zebra",
+     "name": "Zebra",
+     "say": "Listrinhas!",
+     "wiki": "Plains zebra"
+    },
+    {
+     "id": "macaco",
+     "name": "Macaco",
+     "say": "Uh uh ah ah!",
+     "wiki": "Chimpanzee"
+    },
+    {
+     "id": "urso",
+     "name": "Urso",
+     "say": "Grrr!",
+     "wiki": "Brown bear"
+    },
+    {
+     "id": "pinguim",
+     "name": "Pinguim",
+     "say": "Anda balançando!",
+     "wiki": "Emperor penguin"
+    },
+    {
+     "id": "coruja",
+     "name": "Coruja",
+     "say": "Uh uuh!",
+     "wiki": "Barn owl"
+    },
+    {
+     "id": "passarinho",
+     "name": "Passarinho",
+     "say": "Piu piu!",
+     "wiki": "European robin"
+    },
+    {
+     "id": "peixe",
+     "name": "Peixe",
+     "say": "Glub glub!",
+     "wiki": "Amphiprioninae"
+    },
+    {
+     "id": "tartaruga",
+     "name": "Tartaruga",
+     "say": "Devagarinho!",
+     "wiki": "Green sea turtle"
+    },
+    {
+     "id": "sapo",
+     "name": "Sapo",
+     "say": "Croc croc!",
+     "wiki": "Common frog"
+    },
+    {
+     "id": "borboleta",
+     "name": "Borboleta",
+     "say": "Voa, voa!",
+     "wiki": "Monarch butterfly"
+    },
+    {
+     "id": "abelha",
+     "name": "Abelha",
+     "say": "Zzzzz!",
+     "wiki": "Western honey bee"
+    },
+    {
+     "id": "golfinho",
+     "name": "Golfinho",
+     "say": "Ii ii ii!",
+     "wiki": "Common bottlenose dolphin"
+    }
+   ]
+  },
+  {
+   "id": "frutas",
+   "name": "Frutas",
+   "emoji": "🍓",
+   "color": "#ef476f",
+   "items": [
+    {
+     "id": "maca",
+     "name": "Maçã",
+     "say": "Vermelhinha!",
+     "wiki": "Apple"
+    },
+    {
+     "id": "banana",
+     "name": "Banana",
+     "say": "Amarelinha!",
+     "wiki": "Banana"
+    },
+    {
+     "id": "morango",
+     "name": "Morango",
+     "say": "Hummm!",
+     "wiki": "Strawberry"
+    },
+    {
+     "id": "laranja",
+     "name": "Laranja",
+     "say": "Suquinho!",
+     "wiki": "Orange (fruit)"
+    },
+    {
+     "id": "uva",
+     "name": "Uva",
+     "say": "Bolinhas!",
+     "wiki": "Grape"
+    },
+    {
+     "id": "melancia",
+     "name": "Melancia",
+     "say": "Que grandona!",
+     "wiki": "Watermelon"
+    },
+    {
+     "id": "abacaxi",
+     "name": "Abacaxi",
+     "say": "Tem coroa!",
+     "wiki": "Pineapple"
+    },
+    {
+     "id": "pera",
+     "name": "Pera",
+     "say": "Hummm!",
+     "wiki": "Pear"
+    },
+    {
+     "id": "mirtilo",
+     "name": "Mirtilo",
+     "say": "Azulzinho!",
+     "wiki": "Blueberry"
+    },
+    {
+     "id": "kiwi",
+     "name": "Kiwi",
+     "say": "Peludinho!",
+     "wiki": "Kiwifruit"
+    }
+   ]
+  },
+  {
+   "id": "legumes",
+   "name": "Legumes",
+   "emoji": "🥕",
+   "color": "#06d6a0",
+   "items": [
+    {
+     "id": "cenoura",
+     "name": "Cenoura",
+     "say": "Laranjinha!",
+     "wiki": "Carrot"
+    },
+    {
+     "id": "tomate",
+     "name": "Tomate",
+     "say": "Redondinho!",
+     "wiki": "Tomato"
+    },
+    {
+     "id": "brocolis",
+     "name": "Brócolis",
+     "say": "Parece uma arvorezinha!",
+     "wiki": "Broccoli"
+    },
+    {
+     "id": "milho",
+     "name": "Milho",
+     "say": "Amarelinho!",
+     "wiki": "Maize"
+    },
+    {
+     "id": "abobora",
+     "name": "Abóbora",
+     "say": "Que grandona!",
+     "wiki": "Pumpkin"
+    },
+    {
+     "id": "batata",
+     "name": "Batata",
+     "say": "Batatinha!",
+     "wiki": "Potato"
+    },
+    {
+     "id": "pepino",
+     "name": "Pepino",
+     "say": "Verdinho!",
+     "wiki": "Cucumber"
+    },
+    {
+     "id": "ervilha",
+     "name": "Ervilha",
+     "say": "Bolinhas verdes!",
+     "wiki": "Pea"
+    },
+    {
+     "id": "pimentao",
+     "name": "Pimentão",
+     "say": "Colorido!",
+     "wiki": "Bell pepper"
+    },
+    {
+     "id": "abacate",
+     "name": "Abacate",
+     "say": "Tem um caroço!",
+     "wiki": "Avocado"
+    }
+   ]
+  },
+  {
+   "id": "veiculos",
+   "name": "Veículos",
+   "emoji": "🚗",
+   "color": "#118ab2",
+   "items": [
+    {
+     "id": "carro",
+     "name": "Carro",
+     "say": "Bi bi!",
+     "wiki": "Car"
+    },
+    {
+     "id": "onibus",
+     "name": "Ônibus",
+     "say": "Leva muita gente!",
+     "wiki": "Bus"
+    },
+    {
+     "id": "trem",
+     "name": "Trem",
+     "say": "Piuíí! Tchu tchu!",
+     "wiki": "Train"
+    },
+    {
+     "id": "aviao",
+     "name": "Avião",
+     "say": "Vuuum! Lá no céu!",
+     "wiki": "Airliner"
+    },
+    {
+     "id": "barco",
+     "name": "Barco",
+     "say": "Na água!",
+     "wiki": "Sailboat"
+    },
+    {
+     "id": "bicicleta",
+     "name": "Bicicleta",
+     "say": "Trim trim!",
+     "wiki": "Bicycle"
+    },
+    {
+     "id": "trator",
+     "name": "Trator",
+     "say": "Brum brum!",
+     "wiki": "Tractor"
+    },
+    {
+     "id": "bombeiros",
+     "name": "Caminhão de bombeiros",
+     "say": "Uóóó uóóó!",
+     "wiki": "Fire engine"
+    },
+    {
+     "id": "helicoptero",
+     "name": "Helicóptero",
+     "say": "Tá tá tá tá!",
+     "wiki": "Helicopter"
+    },
+    {
+     "id": "foguete",
+     "name": "Foguete",
+     "say": "3, 2, 1... Já!",
+     "wiki": "Rocket"
+    }
+   ]
+  },
+  {
+   "id": "cores",
+   "name": "Cores",
+   "emoji": "🌈",
+   "color": "#ff595e",
+   "type": "color",
+   "items": [
+    {
+     "id": "vermelho",
+     "name": "Vermelho",
+     "hex": "#e63946",
+     "ex": "🍎🍓🚒",
+     "say": "Igual à maçã!"
+    },
+    {
+     "id": "laranja-cor",
+     "name": "Laranja",
+     "hex": "#fb8500",
+     "ex": "🍊🥕🦊",
+     "say": "Igual à cenoura!"
+    },
+    {
+     "id": "amarelo",
+     "name": "Amarelo",
+     "hex": "#ffd60a",
+     "ex": "🍌🌻🐥",
+     "say": "Igual ao sol!"
+    },
+    {
+     "id": "verde",
+     "name": "Verde",
+     "hex": "#2a9d4f",
+     "ex": "🐸🥦🌳",
+     "say": "Igual ao sapo!"
+    },
+    {
+     "id": "azul",
+     "name": "Azul",
+     "hex": "#1d6fe0",
+     "ex": "🐳🫐💧",
+     "say": "Igual ao céu!"
+    },
+    {
+     "id": "roxo",
+     "name": "Roxo",
+     "hex": "#7b2cbf",
+     "ex": "🍇🍆🦄",
+     "say": "Igual à uva!"
+    },
+    {
+     "id": "rosa",
+     "name": "Rosa",
+     "hex": "#ff70a6",
+     "ex": "🐷🌸🦩",
+     "say": "Igual ao porquinho!"
+    },
+    {
+     "id": "marrom",
+     "name": "Marrom",
+     "hex": "#7f4f24",
+     "ex": "🐻🍫🌰",
+     "say": "Igual ao urso!"
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "hex": "#111111",
+     "ex": "🐈‍⬛🎱🐧",
+     "say": "Igual à noite!"
+    },
+    {
+     "id": "branco",
+     "name": "Branco",
+     "hex": "#f4f4f4",
+     "ex": "☁️🐑🥛",
+     "say": "Igual à nuvem!"
+    },
+    {
+     "id": "cinza",
+     "name": "Cinza",
+     "hex": "#8d99ae",
+     "ex": "🐘🐭🪨",
+     "say": "Igual ao elefante!"
+    }
+   ]
+  }
  ]
 }

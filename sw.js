@@ -10,7 +10,7 @@ self.addEventListener('install', (e) => {
     try {
       const data = await (await fetch('content.json', { cache: 'no-store' })).json();
       const imgs = [];
-      data.categories.forEach((cat) => cat.items.forEach((it) => imgs.push(`img/${cat.id}/${it.id}.jpg`)));
+      data.categories.forEach((cat) => cat.items.forEach((it) => !it.hex && imgs.push(`img/${cat.id}/${it.id}.jpg`)));
       await Promise.allSettled(imgs.map((u) => c.add(u)));
     } catch (_) {}
     self.skipWaiting();

@@ -4,6 +4,7 @@
   const screens = { start: $('#start'), home: $('#home'), viewer: $('#viewer') };
   const stage = $('#stage'), photo = $('#photo'), video = $('#video'), bg = $('#bg');
   const label = $('#label'), playBadge = $('#playBadge');
+  const swatch = $('#swatch'), ex = $('#ex');
 
   let data = null;      // conteúdo carregado
   let list = [];        // itens da categoria atual
@@ -117,7 +118,9 @@
       b.className = 'cat';
       const cover = c.cover || c.items[0];
       b.style.backgroundColor = c.color;
-      b.style.backgroundImage = `url("img/${cover.cat}/${cover.id}.jpg")`;
+      b.style.backgroundImage = c.type === 'color'
+        ? 'linear-gradient(135deg,#e63946,#fb8500,#ffd60a,#2a9d4f,#1d6fe0,#7b2cbf)'
+        : `url("img/${cover.cat}/${cover.id}.jpg")`;
       b.innerHTML = `<span class="emo">${c.emoji}</span><span class="nm">${c.name}</span>`;
       b.addEventListener('click', () => openCategory(c));
       cats.appendChild(b);
@@ -128,7 +131,7 @@
 
   function openCategory(c) {
     goFullscreen(); keepAwake();
-    list = shuffle(c.items); idx = 0; autoVideo = !!c.videos;
+    list = c.type === 'color' ? c.items.slice() : shuffle(c.items); idx = 0; autoVideo = !!c.videos;
     show('viewer'); render(true);
   }
 
@@ -137,14 +140,21 @@
   function render(announce) {
     stopVideo();
     const it = list[idx];
-    const url = imgUrl(it);
+    stage.classList.toggle('color', !!it.hex);
     photo.classList.remove('in', 'bounce'); void photo.offsetWidth;
-    photo.src = url; photo.classList.add('in');
-    bg.style.backgroundImage = `url("${url}")`;
+    if (it.hex) {
+      swatch.style.background = it.hex; ex.textContent = it.ex || '';
+      label.style.color = ''; photo.removeAttribute('src'); bg.style.backgroundImage = 'none';
+      swatch.classList.remove('in'); void swatch.offsetWidth; swatch.classList.add('in');
+    } else {
+      const url = imgUrl(it);
+      photo.src = url; photo.classList.add('in');
+      bg.style.backgroundImage = `url("${url}")`;
+    }
     label.textContent = it.name;
     playBadge.classList.toggle('show', !!it.video);
     // pré-carrega vizinhos
-    [idx + 1, idx - 1].forEach((j) => { const n = list[(j + list.length) % list.length]; if (n) new Image().src = imgUrl(n); });
+    [idx + 1, idx - 1].forEach((j) => { const n = list[(j + list.length) % list.length]; if (n && !n.hex) new Image().src = imgUrl(n); });
     if (autoVideo && it.video) playVideo();
     else if (announce) speak(it.name);
   }
@@ -152,8 +162,9 @@
 
   function tapItem() {
     const it = list[idx];
-    photo.classList.remove('bounce'); label.classList.remove('wiggle'); void photo.offsetWidth;
-    photo.classList.add('bounce'); label.classList.add('wiggle');
+    const el = it.hex ? ex : photo;
+    el.classList.remove('bounce'); label.classList.remove('wiggle'); void el.offsetWidth;
+    el.classList.add('bounce'); label.classList.add('wiggle');
     speak(`${it.name}! ${it.say || ''}`);
   }
 

@@ -37,6 +37,8 @@ def main(only):
     todo = []
     for cat in data["categories"]:
         for it in cat["items"]:
+            if it.get("hex"):
+                continue
             out = ROOT / "img" / cat["id"] / f"{it['id']}.jpg"
             if (only and it["id"] in only) or (not only and not out.exists()):
                 todo.append((cat, it, out))

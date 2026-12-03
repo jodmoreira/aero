@@ -121,3 +121,11 @@ h1 { font-size: 40px; margin: 6px 0 24px; letter-spacing: .5px; }
 #night { position: fixed; inset: 0; pointer-events: none; z-index: 50; background: rgba(20, 8, 0, .45); mix-blend-mode: multiply; display: none; }
 body.night #night { display: block; }
 @media (orientation: portrait) { .cat:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+/* Cores */
+.swatch { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; }
+.stage.color .swatch { display: flex; }
+.stage.color #photo, .stage.color .bg { display: none; }
+.swatch.in { animation: popin .35s ease-out; }
+.swatch .ex { font-size: clamp(64px, 22vw, 150px); letter-spacing: 8px; filter: drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
+.swatch .ex.bounce { animation: bounce .55s ease; }
