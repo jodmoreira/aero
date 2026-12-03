@@ -73,7 +73,7 @@
      "name": "Leão",
      "wiki": "Lion",
      "name_de": "Löwe",
-     "sound_src": "File:Lionroar.wav"
+     "sound_src": "File:Lion raring-sound1TamilNadu178.ogg"
     },
     {
      "id": "elefante",
@@ -86,8 +86,7 @@
      "id": "girafa",
      "name": "Girafa",
      "wiki": "Giraffe",
-     "name_de": "Giraffe",
-     "sound_src": "File:Giraffe Hum.oga"
+     "name_de": "Giraffe"
     },
     {
      "id": "zebra",
@@ -122,7 +121,7 @@
      "name": "Coruja",
      "wiki": "Barn owl",
      "name_de": "Eule",
-     "sound_src": "File:Strix aluco - Tawny Owl XC603209.mp3"
+     "sound_src": "File:Strix aluco - Tawny Owl XC500920.mp3"
     },
     {
      "id": "passarinho",
@@ -136,7 +135,8 @@
      "name": "Peixe",
      "wiki": "Amphiprioninae",
      "name_de": "Fisch",
-     "sound_src": "File:Small sea waves at rocky beach.opus"
+     "sound_src": "File:Sea waves.wav",
+     "sound_at": 2
     },
     {
      "id": "tartaruga",
@@ -357,7 +357,7 @@
      "wiki": "Sailboat",
      "name_de": "Boot",
      "file": "File:Hunter 260 sailboat Sea Esta 1246.jpg",
-     "sound_src": "File:Small sea waves at rocky beach.opus"
+     "sound_src": "File:Oceanwavescrushing.ogg"
     },
     {
      "id": "bicicleta",
