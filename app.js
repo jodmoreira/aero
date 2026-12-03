@@ -11,8 +11,29 @@
   let idx = 0;
   let autoVideo = false;
 
-  // ---------- Preferências ----------
-  const prefs = Object.assign({ speak: true, night: false },
+  // ---------- Textos (pt-BR / de-AT) ----------
+  const T = {
+    pt: {
+      go: 'Começar ▶', speak: 'Falar os nomes', night: 'Modo noite (tela mais escura)',
+      ios: '<b>iPhone:</b> para tela cheia de verdade, toque em <b>Compartilhar</b> ⬆️ → <b>Adicionar à Tela de Início</b> e abra pelo ícone.',
+      iosGuided: 'Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).',
+      android: '<b>Android:</b> no menu ⋮ do navegador, use <b>Instalar app</b> / <b>Adicionar à tela inicial</b>. Para a criança não sair do app, ative a <b>Fixação de app</b> (Configurações → Segurança → Fixar app).',
+      hold: 'Para voltar ao menu: <b>segure</b> o botão 🏠 por 1 segundo.',
+      credits: 'Créditos das fotos e vídeos', hello: 'Vamos brincar!', videos: 'Vídeos',
+    },
+    de: {
+      go: 'Los geht’s ▶', speak: 'Namen vorlesen', night: 'Nachtmodus (dunklerer Bildschirm)',
+      ios: '<b>iPhone:</b> Für echten Vollbildmodus auf <b>Teilen</b> ⬆️ → <b>Zum Home-Bildschirm</b> tippen und die App über das Symbol öffnen.',
+      iosGuided: 'Damit das Kind die App nicht verlassen kann: <b>Geführter Zugriff</b> (Einstellungen → Bedienungshilfen → Geführter Zugriff; dann 3× die Seitentaste drücken).',
+      android: '<b>Android:</b> im Browser-Menü ⋮ <b>App installieren</b> / <b>Zum Startbildschirm hinzufügen</b>. Damit das Kind die App nicht verlassen kann: <b>App anpinnen</b> (Einstellungen → Sicherheit → App anpinnen).',
+      hold: 'Zurück zum Menü: den 🏠-Knopf 1 Sekunde lang <b>gedrückt halten</b>.',
+      credits: 'Bildnachweise der Fotos und Videos', hello: 'Spielen wir!', videos: 'Videos',
+    },
+  };
+
+  // ---------- Preferências / Einstellungen ----------
+  const defLang = /^de/i.test(navigator.language) ? 'de' : 'pt';
+  const prefs = Object.assign({ speak: true, night: false, lang: defLang },
     JSON.parse(localStorage.getItem('prefs') || '{}'));
   const optSpeak = $('#optSpeak'), optNight = $('#optNight');
   optSpeak.checked = prefs.speak; optNight.checked = prefs.night;
@@ -24,13 +45,30 @@
   optSpeak.onchange = optNight.onchange = savePrefs;
   document.body.classList.toggle('night', prefs.night);
 
+  // idioma da interface: em "ambos", textos de ajuda aparecem nos dois
+  const langs = () => (prefs.lang === 'both' ? ['pt', 'de'] : [prefs.lang]);
+  function applyLang() {
+    document.documentElement.lang = prefs.lang === 'de' ? 'de-AT' : 'pt-BR';
+    document.querySelectorAll('[data-t]').forEach((el) => {
+      const k = el.dataset.t;
+      el.innerHTML = k === 'go' || k === 'speak' || k === 'night' || k === 'credits'
+        ? langs().map((l) => T[l][k]).join(' · ')
+        : langs().map((l) => T[l][k]).join('<br><br>');
+    });
+    document.querySelectorAll('.langs button').forEach((b) => b.classList.toggle('on', b.dataset.lang === prefs.lang));
+    if (data) buildHome();
+  }
+  document.querySelectorAll('.langs button').forEach((b) => b.addEventListener('click', () => {
+    prefs.lang = b.dataset.lang; savePrefs(); applyLang();
+  }));
+
   // ---------- Dicas por plataforma ----------
   const ua = navigator.userAgent;
   const isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const standalone = window.matchMedia('(display-mode: standalone)').matches ||
                      window.matchMedia('(display-mode: fullscreen)').matches || navigator.standalone;
   if (isIOS && !standalone) $('#iosHint').hidden = false;
-  if (isIOS && standalone) { $('#iosHint').hidden = false; $('#iosHint').innerHTML = 'Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).'; }
+  if (isIOS) $('#iosGuided').hidden = false;
   if (/Android/.test(ua)) $('#androidHint').hidden = false;
 
   // ---------- Bloqueios para mãozinhas ----------
@@ -57,22 +95,32 @@
   }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !screens.start.classList.contains('active')) keepAwake(); });
 
-  // ---------- Voz ----------
-  let voice = null;
+  // ---------- Voz / Stimme ----------
+  const voices = { pt: null, de: null };
   function pickVoice() {
     const vs = speechSynthesis.getVoices();
-    voice = vs.find((v) => v.lang === 'pt-BR' && /Luciana|Google|Francisca|Thalita/i.test(v.name)) ||
-            vs.find((v) => v.lang === 'pt-BR') || vs.find((v) => /^pt/i.test(v.lang)) || null;
+    voices.pt = vs.find((v) => v.lang.replace('_', '-') === 'pt-BR' && /Luciana|Google|Francisca|Thalita/i.test(v.name)) ||
+                vs.find((v) => v.lang.replace('_', '-') === 'pt-BR') || vs.find((v) => /^pt/i.test(v.lang)) || null;
+    voices.de = vs.find((v) => v.lang.replace('_', '-') === 'de-AT') ||
+                vs.find((v) => v.lang.replace('_', '-') === 'de-DE' && /Anna|Google|Helena|Petra/i.test(v.name)) ||
+                vs.find((v) => /^de/i.test(v.lang)) || null;
   }
   if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  function speak(text) {
+  // parts: { pt: 'texto', de: 'Text' } — fala no(s) idioma(s) escolhido(s)
+  function speak(parts) {
     if (!prefs.speak || !('speechSynthesis' in window)) return;
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'pt-BR'; if (voice) u.voice = voice;
-    u.rate = 0.85; u.pitch = 1.15;
-    speechSynthesis.speak(u);
+    langs().forEach((l) => {
+      if (!parts[l]) return;
+      const u = new SpeechSynthesisUtterance(parts[l]);
+      u.lang = l === 'de' ? 'de-AT' : 'pt-BR';
+      if (voices[l]) u.voice = voices[l];
+      u.rate = 0.85; u.pitch = 1.15;
+      speechSynthesis.speak(u);
+    });
   }
+  const nameOf = (it) => ({ pt: it.name, de: it.name_de });
+  const sayOf = (it) => ({ pt: `${it.name}! ${it.say || ''}`, de: `${it.name_de}! ${it.say_de || ''}` });
 
   // ---------- Navegação entre telas ----------
   function show(name) {
@@ -82,7 +130,7 @@
 
   $('#go').addEventListener('click', () => {
     savePrefs(); goFullscreen(); keepAwake(); trapBack();
-    speak('Vamos brincar!');
+    speak({ pt: T.pt.hello, de: T.de.hello });
     show('home');
   });
 
@@ -108,10 +156,11 @@
   // ---------- Categorias ----------
   function buildHome() {
     const cats = $('#cats');
+    cats.innerHTML = '';
     const all = data.categories.slice();
     const vids = [];
     data.categories.forEach((c) => c.items.forEach((it) => { if (it.video) vids.push(Object.assign({ cat: c.id }, it)); }));
-    if (vids.length) all.push({ id: 'videos', name: 'Vídeos', emoji: '🎬', color: '#8338ec', items: vids, videos: true });
+    if (vids.length) all.push({ id: 'videos', name: T.pt.videos, name_de: T.de.videos, emoji: '🎬', color: '#8338ec', items: vids, videos: true });
     all.forEach((c) => {
       c.items.forEach((it) => { it.cat = it.cat || c.id; });
       const b = document.createElement('button');
@@ -121,7 +170,7 @@
       b.style.backgroundImage = c.type === 'color'
         ? 'linear-gradient(135deg,#e63946,#fb8500,#ffd60a,#2a9d4f,#1d6fe0,#7b2cbf)'
         : `url("img/${cover.cat}/${cover.id}.jpg")`;
-      b.innerHTML = `<span class="emo">${c.emoji}</span><span class="nm">${c.name}</span>`;
+      b.innerHTML = `<span class="emo">${c.emoji}</span><span class="nm">${langs().map((l) => (l === 'de' ? c.name_de : c.name)).join('<br>')}</span>`;
       b.addEventListener('click', () => openCategory(c));
       cats.appendChild(b);
     });
@@ -151,12 +200,12 @@
       photo.src = url; photo.classList.add('in');
       bg.style.backgroundImage = `url("${url}")`;
     }
-    label.textContent = it.name;
+    label.innerHTML = prefs.lang === 'both' ? `${it.name}<span class="de">${it.name_de}</span>` : (prefs.lang === 'de' ? it.name_de : it.name);
     playBadge.classList.toggle('show', !!it.video);
     // pré-carrega vizinhos
     [idx + 1, idx - 1].forEach((j) => { const n = list[(j + list.length) % list.length]; if (n && !n.hex) new Image().src = imgUrl(n); });
     if (autoVideo && it.video) playVideo();
-    else if (announce) speak(it.name);
+    else if (announce) speak(nameOf(it));
   }
   function go(d) { idx = (idx + d + list.length) % list.length; render(true); }
 
@@ -165,7 +214,7 @@
     const el = it.hex ? ex : photo;
     el.classList.remove('bounce'); label.classList.remove('wiggle'); void el.offsetWidth;
     el.classList.add('bounce'); label.classList.add('wiggle');
-    speak(`${it.name}! ${it.say || ''}`);
+    speak(sayOf(it));
   }
 
   function playVideo() {
@@ -181,7 +230,7 @@
     if (!video.paused) video.pause();
     video.removeAttribute('src'); video.load();
   }
-  video.addEventListener('ended', () => { stopVideo(); speak(list[idx].name); });
+  video.addEventListener('ended', () => { stopVideo(); speak(nameOf(list[idx])); });
   playBadge.addEventListener('click', (e) => { e.stopPropagation(); playVideo(); });
   $('#prev').addEventListener('click', () => go(-1));
   $('#next').addEventListener('click', () => go(1));
@@ -210,6 +259,7 @@
   });
 
   // ---------- Início ----------
+  applyLang();
   fetch('content.json').then((r) => r.json()).then((d) => { data = d; buildHome(); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

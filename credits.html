@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Créditos — Aero</title>
+<title>Créditos · Bildnachweise — Aero</title>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; background: #101418; color: #dde3ea; margin: 0; padding: 20px max(20px, env(safe-area-inset-left)); line-height: 1.4; }
   a { color: #8ecae6; } h1 { font-size: 24px; } li { margin: 8px 0; font-size: 14px; }
@@ -11,9 +11,10 @@
 </style>
 </head>
 <body>
-<a class="back" href="./">← Voltar</a>
-<h1>Créditos</h1>
+<a class="back" href="./">← Voltar · Zurück</a>
+<h1>Créditos · Bildnachweise</h1>
 <p>Todas as fotos e vídeos vêm do <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, sob licenças livres. Obrigado aos autores!</p>
+<p lang="de-AT">Alle Fotos und Videos stammen von <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> und stehen unter freien Lizenzen. Danke an die Urheberinnen und Urheber!</p>
 <ul id="list"></ul>
 <script>
 fetch('credits.json').then(r => r.json()).then(c => {
@@ -21,7 +22,7 @@ fetch('credits.json').then(r => r.json()).then(c => {
   Object.entries(c).forEach(([path, m]) => {
     const li = document.createElement('li');
     const a = document.createElement('a'); a.href = m.source; a.textContent = path.split('/').pop();
-    li.append(a, ` — ${m.author || 'autor desconhecido'} — ${m.license || ''}`);
+    li.append(a, ` — ${m.author || 'autor desconhecido · Urheber unbekannt'} — ${m.license || ''}`);
     ul.appendChild(li);
   });
 });

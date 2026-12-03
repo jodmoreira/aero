@@ -74,7 +74,7 @@ h1 { font-size: 40px; margin: 6px 0 24px; letter-spacing: .5px; }
 .label {
   position: absolute; left: 50%; transform: translateX(-50%);
   bottom: calc(18px + env(safe-area-inset-bottom));
-  font-size: clamp(30px, 9vw, 64px); font-weight: 900; white-space: nowrap;
+  font-size: clamp(30px, 9vw, 64px); font-weight: 900; max-width: 92vw; width: max-content; text-align: center; line-height: 1.1;
   padding: 6px 26px; border-radius: 999px;
   background: rgba(0,0,0,.45); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
   text-shadow: 0 2px 8px rgba(0,0,0,.6);
@@ -129,3 +129,8 @@ body.night #night { display: block; }
 .swatch.in { animation: popin .35s ease-out; }
 .swatch .ex { font-size: clamp(64px, 22vw, 150px); letter-spacing: 8px; filter: drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
 .swatch .ex.bounce { animation: bounce .55s ease; }
+
+.langs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: -8px 0 20px; }
+.langs button { padding: 12px 4px; border-radius: 14px; background: rgba(255,255,255,.08); font-size: 15px; font-weight: 700; border: 2px solid transparent; }
+.langs button.on { border-color: #ffb703; background: rgba(255,183,3,.18); }
+.label .de { display: block; font-size: .6em; opacity: .85; text-align: center; }

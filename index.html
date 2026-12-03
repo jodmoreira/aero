@@ -17,26 +17,26 @@
 </head>
 <body>
 
-<!-- Tela inicial: para os pais -->
+<!-- Tela inicial: para os pais / Startseite: für die Eltern -->
 <section id="start" class="screen active">
   <div class="start-box">
     <div class="logo">🦒🍓🚂</div>
     <h1>Aero</h1>
-    <button id="go" class="big-btn">Começar ▶</button>
-    <div class="opts">
-      <label><input type="checkbox" id="optSpeak" checked> Falar os nomes</label>
-      <label><input type="checkbox" id="optNight"> Modo noite (tela mais escura)</label>
+    <div class="langs" role="radiogroup">
+      <button data-lang="pt">🇧🇷 Português</button>
+      <button data-lang="de">🇦🇹 Deutsch</button>
+      <button data-lang="both">🇧🇷 + 🇦🇹</button>
     </div>
-    <p id="iosHint" class="hint" hidden>
-      <b>iPhone:</b> para tela cheia de verdade, toque em <b>Compartilhar</b> ⬆️ → <b>Adicionar à Tela de Início</b> e abra pelo ícone.
-      Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).
-    </p>
-    <p id="androidHint" class="hint" hidden>
-      <b>Android:</b> no menu ⋮ do navegador, use <b>Adicionar à tela inicial</b> / <b>Instalar app</b>.
-      Para a criança não sair do app, ative a <b>Fixação de app</b> (Configurações → Segurança → Fixar app).
-    </p>
-    <p class="hint small">Para voltar ao menu: <b>segure</b> o botão 🏠 por 1 segundo.</p>
-    <p class="hint small"><a href="credits.html">Créditos das fotos e vídeos</a></p>
+    <button id="go" class="big-btn" data-t="go"></button>
+    <div class="opts">
+      <label><input type="checkbox" id="optSpeak" checked> <span data-t="speak"></span></label>
+      <label><input type="checkbox" id="optNight"> <span data-t="night"></span></label>
+    </div>
+    <p id="iosHint" class="hint" hidden data-t="ios"></p>
+    <p id="iosGuided" class="hint" hidden data-t="iosGuided"></p>
+    <p id="androidHint" class="hint" hidden data-t="android"></p>
+    <p class="hint small" data-t="hold"></p>
+    <p class="hint small"><a href="credits.html" data-t="credits"></a></p>
   </div>
 </section>
 
