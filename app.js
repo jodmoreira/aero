@@ -14,7 +14,7 @@
   // ---------- Textos (pt-BR / de-AT) ----------
   const T = {
     pt: {
-      go: 'Começar ▶', speak: 'Falar os nomes', night: 'Modo noite (tela mais escura)',
+      go: 'Começar', speak: 'Falar os nomes', night: 'Modo noite (tela mais escura)',
       ios: '<b>iPhone:</b> para tela cheia de verdade, toque em <b>Compartilhar</b> ⬆️ → <b>Adicionar à Tela de Início</b> e abra pelo ícone.',
       iosGuided: 'Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).',
       android: '<b>Android:</b> no menu ⋮ do navegador, use <b>Instalar app</b> / <b>Adicionar à tela inicial</b>. Para a criança não sair do app, ative a <b>Fixação de app</b> (Configurações → Segurança → Fixar app).',
@@ -22,7 +22,7 @@
       credits: 'Créditos das fotos e vídeos', hello: 'Vamos brincar!', videos: 'Vídeos',
     },
     de: {
-      go: 'Los geht’s ▶', speak: 'Namen vorlesen', night: 'Nachtmodus (dunklerer Bildschirm)',
+      go: 'Los geht’s', speak: 'Namen vorlesen', night: 'Nachtmodus (dunklerer Bildschirm)',
       ios: '<b>iPhone:</b> Für echten Vollbildmodus auf <b>Teilen</b> ⬆️ → <b>Zum Home-Bildschirm</b> tippen und die App über das Symbol öffnen.',
       iosGuided: 'Damit das Kind die App nicht verlassen kann: <b>Geführter Zugriff</b> (Einstellungen → Bedienungshilfen → Geführter Zugriff; dann 3× die Seitentaste drücken).',
       android: '<b>Android:</b> im Browser-Menü ⋮ <b>App installieren</b> / <b>Zum Startbildschirm hinzufügen</b>. Damit das Kind die App nicht verlassen kann: <b>App anpinnen</b> (Einstellungen → Sicherheit → App anpinnen).',
@@ -52,7 +52,7 @@
     document.querySelectorAll('[data-t]').forEach((el) => {
       const k = el.dataset.t;
       el.innerHTML = k === 'go' || k === 'speak' || k === 'night' || k === 'credits'
-        ? langs().map((l) => T[l][k]).join(' · ')
+        ? langs().map((l) => T[l][k]).join(' · ') + (k === 'go' ? ' ▶' : '')
         : langs().map((l) => T[l][k]).join('<br><br>');
     });
     document.querySelectorAll('.langs button').forEach((b) => b.classList.toggle('on', b.dataset.lang === prefs.lang));
