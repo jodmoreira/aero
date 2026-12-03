@@ -322,5 +322,29 @@
   "source": "https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg",
   "author": "Fly45yt",
   "license": "CC BY 4.0"
+ },
+ "snd/leao.mp3": {
+  "file": "File:Lion raring-sound1TamilNadu178.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg",
+  "author": "த*உழவன்",
+  "license": "Public domain"
+ },
+ "snd/barco.mp3": {
+  "file": "File:Oceanwavescrushing.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg",
+  "author": "Luftrum",
+  "license": "CC BY 3.0"
+ },
+ "snd/coruja.mp3": {
+  "file": "File:Strix aluco - Tawny Owl XC500920.mp3",
+  "source": "https://commons.wikimedia.org/wiki/File:Strix_aluco_-_Tawny_Owl_XC500920.mp3",
+  "author": "Alvaro Ortiz Troncoso",
+  "license": "CC BY-SA 4.0"
+ },
+ "snd/peixe.mp3": {
+  "file": "File:Sea waves.wav",
+  "source": "https://commons.wikimedia.org/wiki/File:Sea_waves.wav",
+  "author": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0"
  }
 }
