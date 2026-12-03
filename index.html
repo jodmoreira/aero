@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Aero</title>
+<meta name="theme-color" content="#101418">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Aero">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Tela inicial: para os pais -->
+<section id="start" class="screen active">
+  <div class="start-box">
+    <div class="logo">🦒🍓🚂</div>
+    <h1>Aero</h1>
+    <button id="go" class="big-btn">Começar ▶</button>
+    <div class="opts">
+      <label><input type="checkbox" id="optSpeak" checked> Falar os nomes</label>
+      <label><input type="checkbox" id="optNight"> Modo noite (tela mais escura)</label>
+    </div>
+    <p id="iosHint" class="hint" hidden>
+      <b>iPhone:</b> para tela cheia de verdade, toque em <b>Compartilhar</b> ⬆️ → <b>Adicionar à Tela de Início</b> e abra pelo ícone.
+      Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).
+    </p>
+    <p id="androidHint" class="hint" hidden>
+      <b>Android:</b> no menu ⋮ do navegador, use <b>Adicionar à tela inicial</b> / <b>Instalar app</b>.
+      Para a criança não sair do app, ative a <b>Fixação de app</b> (Configurações → Segurança → Fixar app).
+    </p>
+    <p class="hint small">Para voltar ao menu: <b>segure</b> o botão 🏠 por 1 segundo.</p>
+    <p class="hint small"><a href="credits.html">Créditos das fotos e vídeos</a></p>
+  </div>
+</section>
+
+<!-- Escolha de categoria -->
+<section id="home" class="screen">
+  <div id="cats" class="cats"></div>
+  <button class="hold-btn exit-btn" data-action="start" aria-label="Sair"><span>⚙️</span></button>
+</section>
+
+<!-- Visualizador -->
+<section id="viewer" class="screen">
+  <div class="stage" id="stage">
+    <div class="bg" id="bg"></div>
+    <img id="photo" alt="" draggable="false">
+    <video id="video" playsinline webkit-playsinline preload="none"></video>
+    <div class="label" id="label"></div>
+    <button class="play-badge" id="playBadge" aria-label="Ver vídeo">▶</button>
+  </div>
+  <button class="nav prev" id="prev" aria-label="Anterior">‹</button>
+  <button class="nav next" id="next" aria-label="Próximo">›</button>
+  <button class="hold-btn home-btn" data-action="home" aria-label="Menu"><span>🏠</span></button>
+</section>
+
+<div id="night"></div>
+<script src="app.js"></script>
+</body>
+</html>
