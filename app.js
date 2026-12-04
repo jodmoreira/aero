@@ -182,7 +182,7 @@
       c.items.forEach((it) => { it.cat = it.cat || c.id; });
       const b = document.createElement('button');
       b.className = 'cat';
-      const cover = c.cover || c.items[0];
+      const cover = c.cover || c.items[Math.floor(Math.random() * c.items.length)];
       b.style.backgroundColor = c.color;
       b.style.backgroundImage = c.type === 'color'
         ? 'linear-gradient(135deg,#e63946,#fb8500,#ffd60a,#2a9d4f,#1d6fe0,#7b2cbf)'
@@ -197,7 +197,7 @@
 
   function openCategory(c) {
     goFullscreen(); keepAwake();
-    list = c.type === 'color' ? c.items.slice() : shuffle(c.items); idx = 0; autoVideo = !!c.videos;
+    list = shuffle(c.items); idx = 0; autoVideo = !!c.videos;
     show('viewer'); render(true);
   }
 
@@ -224,7 +224,15 @@
     if (autoVideo && it.video) playVideo();
     else if (announce) playSound(it);
   }
-  function go(d) { idx = (idx + d + list.length) % list.length; render(true); }
+  function go(d) {
+    // ao dar a volta completa, embaralha de novo (sem repetir o que acabou de aparecer)
+    if (d > 0 && idx === list.length - 1 && list.length > 2) {
+      const last = list[idx]; list = shuffle(list);
+      if (list[0] === last) list.push(list.shift());
+      idx = 0;
+    } else idx = (idx + d + list.length) % list.length;
+    render(true);
+  }
 
   function tapItem() {
     const it = list[idx];
