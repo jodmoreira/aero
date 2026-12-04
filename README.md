@@ -2,7 +2,7 @@
 
 🇧🇷 Português · 🇦🇹 [Deutsch](#-deutsch)
 
-Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais, frutas, legumes, objetos e cores para uma criança pequena — feito para usar no celular, na cama, sem distrações.
+Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais, frutas e legumes, objetos e cores para uma criança pequena — feito para usar no celular, na cama, sem distrações.
 
 ## Como usar
 

@@ -217,7 +217,8 @@
      "id": "onca",
      "name": "Onça-pintada",
      "name_de": "Jaguar",
-     "wiki": "Jaguar"
+     "wiki": "Jaguar",
+     "own_photo": true
     },
     {
      "id": "preguica",
@@ -253,7 +254,8 @@
      "id": "jacare",
      "name": "Jacaré",
      "name_de": "Kaiman",
-     "wiki": "Yacare caiman"
+     "wiki": "Yacare caiman",
+     "own_photo": true
     },
     {
      "id": "tatu",
@@ -326,7 +328,7 @@
   },
   {
    "id": "frutas",
-   "name": "Frutas",
+   "name": "Frutas e legumes",
    "emoji": "🍓",
    "color": "#ef476f",
    "items": [
@@ -340,7 +342,8 @@
      "id": "banana",
      "name": "Banana",
      "wiki": "Banana",
-     "name_de": "Banane"
+     "name_de": "Banane",
+     "own_photo": true
     },
     {
      "id": "morango",
@@ -416,7 +419,8 @@
      "id": "goiaba",
      "name": "Goiaba",
      "name_de": "Guave",
-     "wiki": "Psidium guajava"
+     "wiki": "Psidium guajava",
+     "own_photo": true
     },
     {
      "id": "caju",
@@ -467,7 +471,8 @@
      "id": "limao",
      "name": "Limão",
      "name_de": "Limette",
-     "wiki": "Lime (fruit)"
+     "wiki": "Lime (fruit)",
+     "own_photo": true
     },
     {
      "id": "cereja",
@@ -499,16 +504,13 @@
      "name": "Framboesa",
      "name_de": "Himbeere",
      "wiki": "Raspberry"
-    }
-   ],
-   "name_de": "Obst"
-  },
-  {
-   "id": "legumes",
-   "name": "Legumes",
-   "emoji": "🥕",
-   "color": "#06d6a0",
-   "items": [
+    },
+    {
+     "id": "amora",
+     "name": "Amora",
+     "name_de": "Brombeere",
+     "own_photo": true
+    },
     {
      "id": "cenoura",
      "name": "Cenoura",
@@ -571,7 +573,7 @@
      "name_de": "Avocado"
     }
    ],
-   "name_de": "Gemüse"
+   "name_de": "Obst und Gemüse"
   },
   {
    "id": "objetos",

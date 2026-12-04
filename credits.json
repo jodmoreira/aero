@@ -11,47 +11,17 @@
   "author": "Keith Weller",
   "license": "Public domain"
  },
- "img/legumes/batata.jpg": {
-  "file": "File:Patates.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
-  "author": "Scott Bauer, USDA ARS",
-  "license": "Public domain"
- },
  "img/frutas/mirtilo.jpg": {
   "file": "File:Blueberries.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg",
   "author": "The original Uploader was Oven Fresh at English Wikipedia",
   "license": "Public domain"
  },
- "img/legumes/tomate.jpg": {
-  "file": "File:Tomato je.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
-  "author": "Softeis",
-  "license": "CC BY-SA 3.0"
- },
- "img/legumes/ervilha.jpg": {
-  "file": "File:Doperwt rijserwt peulen Pisum sativum.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
-  "author": "Rasbak",
-  "license": "CC BY-SA 3.0"
- },
- "img/legumes/milho.jpg": {
-  "file": "File:Yellow Corn on the Cob (35115370841).jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Yellow_Corn_on_the_Cob_(35115370841).jpg",
-  "author": "Willis Lam",
-  "license": "CC BY-SA 2.0"
- },
  "img/frutas/banana.jpg": {
-  "file": "File:Bananavarieties.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
-  "author": "TimothyPilgrim",
-  "license": "CC BY-SA 3.0"
- },
- "img/legumes/pepino.jpg": {
-  "file": "File:ARS cucumber.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
-  "author": "Stephen Ausmus, USDA ARS",
-  "license": "Public domain"
+  "file": "",
+  "source": "",
+  "author": "Foto enviada pela família · von der Familie beigesteuert",
+  "license": ""
  },
  "img/animais/borboleta.jpg": {
   "file": "File:Monarch Butterfly Danaus plexippus Male 2664px.jpg",
@@ -77,35 +47,11 @@
   "author": "Richard Bartz, Munich aka Makro Freak Image:MFB.jpg",
   "license": "CC BY-SA 2.5"
  },
- "img/legumes/abacate.jpg": {
-  "file": "File:Persea americana fruit 2.JPG",
-  "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
-  "author": "B.navez",
-  "license": "CC BY-SA 3.0"
- },
- "img/legumes/abobora.jpg": {
-  "file": "File:FrenchMarketPumpkinsB.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
-  "author": "Infrogmation of New Orleans",
-  "license": "CC BY-SA 3.0"
- },
  "img/frutas/maca.jpg": {
   "file": "File:Pink lady and cross section.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg",
   "author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
   "license": "GFDL 1.2"
- },
- "img/legumes/brocolis.jpg": {
-  "file": "File:Broccoli and cross section edit.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg",
-  "author": "Fir0002",
-  "license": "GFDL 1.2"
- },
- "img/legumes/pimentao.jpg": {
-  "file": "File:Green-Yellow-Red-Pepper-2009.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
-  "author": "Kham Tran - www.khamtran.com",
-  "license": "CC BY-SA 3.0"
  },
  "img/animais/pato.jpg": {
   "file": "File:Anas platyrhynchos male female quadrat.jpg",
@@ -195,12 +141,6 @@
   "file": "File:Tursiops truncatus 01-cropped.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
   "author": "NASA",
-  "license": "Public domain"
- },
- "img/legumes/cenoura.jpg": {
-  "file": "File:Vegetable-Carrot-Bundle-wStalks.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
-  "author": "Evan-Amos",
   "license": "Public domain"
  },
  "img/frutas/laranja.jpg": {
@@ -318,10 +258,10 @@
   "license": "Public domain"
  },
  "img/animais/onca.jpg": {
-  "file": "File:Standing jaguar.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg",
-  "author": "USFWS",
-  "license": "Public domain"
+  "file": "",
+  "source": "",
+  "author": "Foto enviada pela família · von der Familie beigesteuert",
+  "license": ""
  },
  "img/objetos/chapeu.jpg": {
   "file": "File:Sun Hat hanged on a wall.jpg",
@@ -336,10 +276,10 @@
   "license": ""
  },
  "img/frutas/limao.jpg": {
-  "file": "File:Lime Blossom.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Lime_Blossom.jpg",
-  "author": "Prosthetic Head",
-  "license": "CC BY-SA 3.0"
+  "file": "",
+  "source": "",
+  "author": "Foto enviada pela família · von der Familie beigesteuert",
+  "license": ""
  },
  "img/objetos/xicara.jpg": {
   "file": "File:Mug of Tea.JPG",
@@ -462,10 +402,10 @@
   "license": "CC BY-SA 4.0"
  },
  "img/animais/jacare.jpg": {
-  "file": "File:Yacare Caiman (Caiman Yacare) - Flickr - berniedup.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Yacare_Caiman_(Caiman_Yacare)_-_Flickr_-_berniedup.jpg",
-  "author": "Bernard DUPONT from FRANCE",
-  "license": "CC BY-SA 2.0"
+  "file": "",
+  "source": "",
+  "author": "Foto enviada pela família · von der Familie beigesteuert",
+  "license": ""
  },
  "img/animais/tigre.jpg": {
   "file": "File:Bengal tiger (Panthera tigris tigris) female 3 crop.jpg",
@@ -546,10 +486,10 @@
   "license": "CC BY-SA 4.0"
  },
  "img/frutas/goiaba.jpg": {
-  "file": "File:Psidium guajava fruit.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Psidium_guajava_fruit.jpg",
-  "author": "",
-  "license": "CC BY-SA 3.0"
+  "file": "",
+  "source": "",
+  "author": "Foto enviada pela família · von der Familie beigesteuert",
+  "license": ""
  },
  "img/animais/capivara.jpg": {
   "file": "File:Capybaracropped.jpg",
@@ -628,5 +568,71 @@
   "source": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
   "author": "Trougnouf",
   "license": "CC BY 4.0"
+ },
+ "img/frutas/cenoura.jpg": {
+  "file": "File:Vegetable-Carrot-Bundle-wStalks.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain"
+ },
+ "img/frutas/tomate.jpg": {
+  "file": "File:Tomato je.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+  "author": "Softeis",
+  "license": "CC BY-SA 3.0"
+ },
+ "img/frutas/brocolis.jpg": {
+  "file": "File:Broccoli and cross section edit.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg",
+  "author": "Fir0002",
+  "license": "GFDL 1.2"
+ },
+ "img/frutas/milho.jpg": {
+  "file": "File:Yellow Corn on the Cob (35115370841).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Yellow_Corn_on_the_Cob_(35115370841).jpg",
+  "author": "Willis Lam",
+  "license": "CC BY-SA 2.0"
+ },
+ "img/frutas/abobora.jpg": {
+  "file": "File:FrenchMarketPumpkinsB.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+  "author": "Infrogmation of New Orleans",
+  "license": "CC BY-SA 3.0"
+ },
+ "img/frutas/batata.jpg": {
+  "file": "File:Patates.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+  "author": "Scott Bauer, USDA ARS",
+  "license": "Public domain"
+ },
+ "img/frutas/pepino.jpg": {
+  "file": "File:ARS cucumber.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+  "author": "Stephen Ausmus, USDA ARS",
+  "license": "Public domain"
+ },
+ "img/frutas/ervilha.jpg": {
+  "file": "File:Doperwt rijserwt peulen Pisum sativum.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+  "author": "Rasbak",
+  "license": "CC BY-SA 3.0"
+ },
+ "img/frutas/pimentao.jpg": {
+  "file": "File:Green-Yellow-Red-Pepper-2009.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+  "author": "Kham Tran - www.khamtran.com",
+  "license": "CC BY-SA 3.0"
+ },
+ "img/frutas/abacate.jpg": {
+  "file": "File:Persea americana fruit 2.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+  "author": "B.navez",
+  "license": "CC BY-SA 3.0"
+ },
+ "img/frutas/amora.jpg": {
+  "file": "",
+  "source": "",
+  "author": "Foto enviada pela família · von der Familie beigesteuert",
+  "license": ""
  }
 }
