@@ -138,3 +138,23 @@ body.night #night { display: block; }
 /* Som liga/desliga (segurar) */
 #viewer .snd-btn { left: calc(76px + env(safe-area-inset-left)); }
 #home .snd-btn { top: auto; bottom: calc(12px + env(safe-area-inset-bottom)); }
+
+/* Celular em pé: setas e nome numa barra embaixo, fora da foto */
+@media (orientation: portrait) {
+  #viewer { --bar: calc(112px + env(safe-area-inset-bottom)); }
+  #photo, #video { height: calc(100% - var(--bar)); bottom: auto; }
+  .bg { bottom: var(--bar); inset: 0 0 var(--bar) 0; transform: none; }
+  .stage { background: #000; }
+  .stage.color .swatch { bottom: var(--bar); }
+  .nav {
+    top: auto; transform: none; bottom: calc(14px + env(safe-area-inset-bottom));
+    width: 76px; height: 84px; font-size: 60px; background: rgba(255,255,255,.12);
+  }
+  .nav.prev { left: calc(10px + env(safe-area-inset-left)); }
+  .nav.next { right: calc(10px + env(safe-area-inset-right)); }
+  .label {
+    bottom: calc(24px + env(safe-area-inset-bottom));
+    max-width: calc(100vw - 190px); font-size: clamp(24px, 7vw, 44px); padding: 6px 16px;
+    white-space: normal; overflow-wrap: anywhere;
+  }
+}

@@ -15,7 +15,7 @@ Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais
 Na tela da foto:
 
 - **Tocar na foto** → toca o som de verdade (latido, mugido, mar, floresta, relógio…) e a foto pula. Itens sem gravação fazem um "plim" suave. O app não usa a voz do celular.
-- **Arrastar para o lado** ou usar as setas ‹ › → próxima / anterior.
+- **Arrastar para o lado** ou usar as setas ‹ › (no celular em pé, ficam embaixo, fora da foto) → próxima / anterior.
 - **▶ vermelho** → vídeo daquele animal.
 - **🏠** → precisa **segurar 1 segundo** para voltar ao menu (assim a criança não sai sem querer).
 - **🔊 / 🔇** → **segure 1 segundo** para desligar ou ligar o som (também na tela das categorias).
@@ -63,7 +63,7 @@ Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos
 Beim Foto:
 
 - **Aufs Foto tippen** → ein echtes Geräusch ertönt (Bellen, Muhen, Meer, Wald, Uhr …) und das Foto hüpft. Einträge ohne Aufnahme machen ein sanftes „Pling“. Die App verwendet keine Computerstimme.
-- **Zur Seite wischen** oder die Pfeile ‹ › → nächstes / voriges Bild.
+- **Zur Seite wischen** oder die Pfeile ‹ › (am Handy hochkant unten, außerhalb des Fotos) → nächstes / voriges Bild.
 - **Roter ▶-Knopf** → Video zu diesem Tier.
 - **🏠** → **1 Sekunde gedrückt halten**, um zurück ins Menü zu kommen (damit das Kind nicht aus Versehen rauskommt).
 - **🔊 / 🔇** → **1 Sekunde gedrückt halten**, um den Ton aus- oder einzuschalten (auch bei den Kategorien).
