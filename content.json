@@ -402,13 +402,15 @@
      "id": "mamao",
      "name": "Mamão",
      "name_de": "Papaya",
-     "wiki": "Papaya"
+     "wiki": "Papaya",
+     "file": "File:Papaya half.jpg"
     },
     {
      "id": "maracuja",
      "name": "Maracujá",
      "name_de": "Maracuja",
-     "wiki": "Passiflora edulis"
+     "wiki": "Passiflora edulis",
+     "file": "File:Passionsfrucht-Gelbe Marakuja (offen).jpg"
     },
     {
      "id": "goiaba",
@@ -426,7 +428,8 @@
      "id": "acai",
      "name": "Açaí",
      "name_de": "Açaí",
-     "wiki": "Euterpe oleracea"
+     "wiki": "Euterpe oleracea",
+     "file": "File:Owoce Acai.jpg"
     },
     {
      "id": "jabuticaba",
@@ -438,13 +441,15 @@
      "id": "coco",
      "name": "Coco",
      "name_de": "Kokosnuss",
-     "wiki": "Coconut"
+     "wiki": "Coconut",
+     "file": "File:Tender coconut image.jpg"
     },
     {
      "id": "acerola",
      "name": "Acerola",
      "name_de": "Acerola",
-     "wiki": "Malpighia emarginata"
+     "wiki": "Malpighia emarginata",
+     "file": "File:Malpighia emarginata in Margarita Island.jpg"
     },
     {
      "id": "pitanga",
@@ -474,7 +479,8 @@
      "id": "pessego",
      "name": "Pêssego",
      "name_de": "Pfirsich",
-     "wiki": "Peach"
+     "wiki": "Peach",
+     "file": "File:Autumn Red peaches.jpg"
     },
     {
      "id": "ameixa",
@@ -578,7 +584,8 @@
      "id": "bola",
      "name": "Bola",
      "name_de": "Ball",
-     "wiki": "Ball"
+     "wiki": "Ball",
+     "file": "File:BeachBall.jpg"
     },
     {
      "id": "ursinho",
@@ -593,16 +600,11 @@
      "wiki": "Balloon"
     },
     {
-     "id": "livro",
-     "name": "Livro",
-     "name_de": "Buch",
-     "wiki": "Book"
-    },
-    {
      "id": "sapato",
      "name": "Sapato",
      "name_de": "Schuh",
-     "wiki": "Shoe"
+     "wiki": "Shoe",
+     "file": "File:A pair of kids sneakers.jpg"
     },
     {
      "id": "meia",
@@ -614,7 +616,8 @@
      "id": "chapeu",
      "name": "Chapéu",
      "name_de": "Hut",
-     "wiki": "Hat"
+     "wiki": "Hat",
+     "file": "File:Sun Hat hanged on a wall.jpg"
     },
     {
      "id": "oculos",
@@ -633,12 +636,6 @@
      "name": "Copo",
      "name_de": "Glas",
      "wiki": "Drinking glass"
-    },
-    {
-     "id": "prato",
-     "name": "Prato",
-     "name_de": "Teller",
-     "wiki": "Plate (dishware)"
     },
     {
      "id": "xicara",
@@ -662,7 +659,8 @@
      "id": "cama",
      "name": "Cama",
      "name_de": "Bett",
-     "wiki": "Bed"
+     "wiki": "Bed",
+     "file": "File:Cozy bedroom with a large bed and simple decor in a modern home.jpg"
     },
     {
      "id": "chave",
@@ -704,7 +702,8 @@
      "id": "sino",
      "name": "Sino",
      "name_de": "Glocke",
-     "wiki": "Bell"
+     "wiki": "Bell",
+     "file": "File:A brass bell.JPG"
     }
    ]
   },
