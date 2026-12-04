@@ -194,6 +194,132 @@
      "name_de": "Delfin",
      "sound_src": "File:161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav",
      "sound": "snd/golfinho.mp3"
+    },
+    {
+     "id": "capivara",
+     "name": "Capivara",
+     "name_de": "Wasserschwein",
+     "wiki": "Capybara"
+    },
+    {
+     "id": "arara",
+     "name": "Arara",
+     "name_de": "Ara",
+     "wiki": "Blue-and-yellow macaw"
+    },
+    {
+     "id": "tucano",
+     "name": "Tucano",
+     "name_de": "Tukan",
+     "wiki": "Toco toucan"
+    },
+    {
+     "id": "onca",
+     "name": "Onça-pintada",
+     "name_de": "Jaguar",
+     "wiki": "Jaguar"
+    },
+    {
+     "id": "preguica",
+     "name": "Bicho-preguiça",
+     "name_de": "Faultier",
+     "wiki": "Brown-throated sloth"
+    },
+    {
+     "id": "tamandua",
+     "name": "Tamanduá",
+     "name_de": "Ameisenbär",
+     "wiki": "Giant anteater"
+    },
+    {
+     "id": "mico",
+     "name": "Mico-leão-dourado",
+     "name_de": "Goldenes Löwenäffchen",
+     "wiki": "Golden lion tamarin"
+    },
+    {
+     "id": "sagui",
+     "name": "Sagui",
+     "name_de": "Weißbüschelaffe",
+     "wiki": "Common marmoset"
+    },
+    {
+     "id": "boto",
+     "name": "Boto-cor-de-rosa",
+     "name_de": "Rosa Flussdelfin",
+     "wiki": "Amazon river dolphin"
+    },
+    {
+     "id": "jacare",
+     "name": "Jacaré",
+     "name_de": "Kaiman",
+     "wiki": "Yacare caiman"
+    },
+    {
+     "id": "tatu",
+     "name": "Tatu",
+     "name_de": "Gürteltier",
+     "wiki": "Six-banded armadillo"
+    },
+    {
+     "id": "papagaio",
+     "name": "Papagaio",
+     "name_de": "Papagei",
+     "wiki": "Turquoise-fronted amazon"
+    },
+    {
+     "id": "quati",
+     "name": "Quati",
+     "name_de": "Nasenbär",
+     "wiki": "South American coati"
+    },
+    {
+     "id": "beija-flor",
+     "name": "Beija-flor",
+     "name_de": "Kolibri",
+     "wiki": "Swallow-tailed hummingbird"
+    },
+    {
+     "id": "anta",
+     "name": "Anta",
+     "name_de": "Tapir",
+     "wiki": "South American tapir"
+    },
+    {
+     "id": "lobo-guara",
+     "name": "Lobo-guará",
+     "name_de": "Mähnenwolf",
+     "wiki": "Maned wolf"
+    },
+    {
+     "id": "bem-te-vi",
+     "name": "Bem-te-vi",
+     "name_de": "Schwefeltyrann",
+     "wiki": "Great kiskadee"
+    },
+    {
+     "id": "tigre",
+     "name": "Tigre",
+     "name_de": "Tiger",
+     "wiki": "Tiger"
+    },
+    {
+     "id": "hipopotamo",
+     "name": "Hipopótamo",
+     "name_de": "Nilpferd",
+     "wiki": "Hippopotamus"
+    },
+    {
+     "id": "cabra",
+     "name": "Cabra",
+     "name_de": "Ziege",
+     "wiki": "Goat"
+    },
+    {
+     "id": "joaninha",
+     "name": "Joaninha",
+     "name_de": "Marienkäfer",
+     "wiki": "Coccinella septempunctata"
     }
    ],
    "name_de": "Tiere"
@@ -265,6 +391,108 @@
      "wiki": "Kiwifruit",
      "name_de": "Kiwi",
      "file": "File:Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg"
+    },
+    {
+     "id": "manga",
+     "name": "Manga",
+     "name_de": "Mango",
+     "wiki": "Mango"
+    },
+    {
+     "id": "mamao",
+     "name": "Mamão",
+     "name_de": "Papaya",
+     "wiki": "Papaya"
+    },
+    {
+     "id": "maracuja",
+     "name": "Maracujá",
+     "name_de": "Maracuja",
+     "wiki": "Passiflora edulis"
+    },
+    {
+     "id": "goiaba",
+     "name": "Goiaba",
+     "name_de": "Guave",
+     "wiki": "Psidium guajava"
+    },
+    {
+     "id": "caju",
+     "name": "Caju",
+     "name_de": "Cashewapfel",
+     "wiki": "Cashew"
+    },
+    {
+     "id": "acai",
+     "name": "Açaí",
+     "name_de": "Açaí",
+     "wiki": "Euterpe oleracea"
+    },
+    {
+     "id": "jabuticaba",
+     "name": "Jabuticaba",
+     "name_de": "Jabuticaba",
+     "wiki": "Plinia cauliflora"
+    },
+    {
+     "id": "coco",
+     "name": "Coco",
+     "name_de": "Kokosnuss",
+     "wiki": "Coconut"
+    },
+    {
+     "id": "acerola",
+     "name": "Acerola",
+     "name_de": "Acerola",
+     "wiki": "Malpighia emarginata"
+    },
+    {
+     "id": "pitanga",
+     "name": "Pitanga",
+     "name_de": "Surinamkirsche",
+     "wiki": "Eugenia uniflora"
+    },
+    {
+     "id": "carambola",
+     "name": "Carambola",
+     "name_de": "Sternfrucht",
+     "wiki": "Carambola"
+    },
+    {
+     "id": "limao",
+     "name": "Limão",
+     "name_de": "Limette",
+     "wiki": "Lime (fruit)"
+    },
+    {
+     "id": "cereja",
+     "name": "Cereja",
+     "name_de": "Kirsche",
+     "wiki": "Cherry"
+    },
+    {
+     "id": "pessego",
+     "name": "Pêssego",
+     "name_de": "Pfirsich",
+     "wiki": "Peach"
+    },
+    {
+     "id": "ameixa",
+     "name": "Ameixa",
+     "name_de": "Zwetschke",
+     "wiki": "Plum"
+    },
+    {
+     "id": "damasco",
+     "name": "Damasco",
+     "name_de": "Marille",
+     "wiki": "Apricot"
+    },
+    {
+     "id": "framboesa",
+     "name": "Framboesa",
+     "name_de": "Himbeere",
+     "wiki": "Raspberry"
     }
    ],
    "name_de": "Obst"
@@ -340,94 +568,145 @@
    "name_de": "Gemüse"
   },
   {
-   "id": "veiculos",
-   "name": "Veículos",
-   "emoji": "🚗",
+   "id": "objetos",
+   "name": "Objetos",
+   "name_de": "Sachen",
+   "emoji": "🧸",
    "color": "#118ab2",
    "items": [
     {
-     "id": "carro",
-     "name": "Carro",
-     "wiki": "Car",
-     "name_de": "Auto",
-     "sound_src": "File:Car Horn.wav",
-     "sound": "snd/carro.mp3"
+     "id": "bola",
+     "name": "Bola",
+     "name_de": "Ball",
+     "wiki": "Ball"
     },
     {
-     "id": "onibus",
-     "name": "Ônibus",
-     "wiki": "Bus",
-     "name_de": "Bus",
-     "sound_src": "File:20180323-bus-munich.opus",
-     "sound": "snd/onibus.mp3"
+     "id": "ursinho",
+     "name": "Ursinho",
+     "name_de": "Teddybär",
+     "wiki": "Teddy bear"
     },
     {
-     "id": "trem",
-     "name": "Trem",
-     "wiki": "Train",
-     "name_de": "Zug",
-     "sound_src": "File:Sound of American Train Horn Nathan Airchime K5LA.ogg",
-     "sound": "snd/trem.mp3"
+     "id": "balao",
+     "name": "Balão",
+     "name_de": "Luftballon",
+     "wiki": "Balloon"
     },
     {
-     "id": "aviao",
-     "name": "Avião",
-     "wiki": "Airliner",
-     "name_de": "Flugzeug",
-     "sound_src": "File:Jet airliner overhead.ogg",
-     "sound": "snd/aviao.mp3"
+     "id": "livro",
+     "name": "Livro",
+     "name_de": "Buch",
+     "wiki": "Book"
     },
     {
-     "id": "barco",
-     "name": "Barco",
-     "wiki": "Sailboat",
-     "name_de": "Boot",
-     "file": "File:Hunter 260 sailboat Sea Esta 1246.jpg",
-     "sound_src": "File:Oceanwavescrushing.ogg",
-     "sound": "snd/barco.mp3"
+     "id": "sapato",
+     "name": "Sapato",
+     "name_de": "Schuh",
+     "wiki": "Shoe"
     },
     {
-     "id": "bicicleta",
-     "name": "Bicicleta",
-     "wiki": "Bicycle",
-     "name_de": "Radl",
-     "sound_src": "File:Bicycle-bell.wav",
-     "sound": "snd/bicicleta.mp3"
+     "id": "meia",
+     "name": "Meia",
+     "name_de": "Socken",
+     "wiki": "Sock"
     },
     {
-     "id": "trator",
-     "name": "Trator",
-     "wiki": "Tractor",
-     "name_de": "Traktor",
-     "sound_src": "File:WWS TractorUrsusC328driving.ogg",
-     "sound": "snd/trator.mp3"
+     "id": "chapeu",
+     "name": "Chapéu",
+     "name_de": "Hut",
+     "wiki": "Hat"
     },
     {
-     "id": "bombeiros",
-     "name": "Caminhão de bombeiros",
-     "wiki": "Fire engine",
-     "name_de": "Feuerwehrauto",
-     "sound_src": "File:WWS Fireenginesiren.ogg",
-     "sound": "snd/bombeiros.mp3"
+     "id": "oculos",
+     "name": "Óculos",
+     "name_de": "Brille",
+     "wiki": "Glasses"
     },
     {
-     "id": "helicoptero",
-     "name": "Helicóptero",
-     "wiki": "Helicopter",
-     "name_de": "Hubschrauber",
-     "sound_src": "File:Helicopter flying overhead.wav",
-     "sound": "snd/helicoptero.mp3"
+     "id": "colher",
+     "name": "Colher",
+     "name_de": "Löffel",
+     "wiki": "Spoon"
     },
     {
-     "id": "foguete",
-     "name": "Foguete",
-     "wiki": "Rocket",
-     "name_de": "Rakete",
-     "sound_src": "File:Artemis II Live Launch Coverage - Pad Camera Site 4 (KSC-20260401-AU-LMM01-0001-Artemis II Live Launch Coverage Pad Camera Site 4).wav",
-     "sound": "snd/foguete.mp3"
+     "id": "copo",
+     "name": "Copo",
+     "name_de": "Glas",
+     "wiki": "Drinking glass"
+    },
+    {
+     "id": "prato",
+     "name": "Prato",
+     "name_de": "Teller",
+     "wiki": "Plate (dishware)"
+    },
+    {
+     "id": "xicara",
+     "name": "Xícara",
+     "name_de": "Häferl",
+     "wiki": "Mug"
+    },
+    {
+     "id": "escova",
+     "name": "Escova de dentes",
+     "name_de": "Zahnbürste",
+     "wiki": "Toothbrush"
+    },
+    {
+     "id": "cadeira",
+     "name": "Cadeira",
+     "name_de": "Sessel",
+     "wiki": "Chair"
+    },
+    {
+     "id": "cama",
+     "name": "Cama",
+     "name_de": "Bett",
+     "wiki": "Bed"
+    },
+    {
+     "id": "chave",
+     "name": "Chave",
+     "name_de": "Schlüssel",
+     "wiki": "Key (lock)"
+    },
+    {
+     "id": "relogio",
+     "name": "Relógio",
+     "name_de": "Uhr",
+     "wiki": "Alarm clock"
+    },
+    {
+     "id": "telefone",
+     "name": "Telefone",
+     "name_de": "Telefon",
+     "wiki": "Telephone"
+    },
+    {
+     "id": "guarda-chuva",
+     "name": "Guarda-chuva",
+     "name_de": "Regenschirm",
+     "wiki": "Umbrella"
+    },
+    {
+     "id": "lapis",
+     "name": "Lápis",
+     "name_de": "Bleistift",
+     "wiki": "Pencil"
+    },
+    {
+     "id": "tambor",
+     "name": "Tambor",
+     "name_de": "Trommel",
+     "wiki": "Drum"
+    },
+    {
+     "id": "sino",
+     "name": "Sino",
+     "name_de": "Glocke",
+     "wiki": "Bell"
     }
-   ],
-   "name_de": "Fahrzeuge"
+   ]
   },
   {
    "id": "cores",

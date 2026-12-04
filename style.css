@@ -134,3 +134,7 @@ body.night #night { display: block; }
 .langs button { padding: 12px 4px; border-radius: 14px; background: rgba(255,255,255,.08); font-size: 15px; font-weight: 700; border: 2px solid transparent; }
 .langs button.on { border-color: #ffb703; background: rgba(255,183,3,.18); }
 .label .de { display: block; font-size: .6em; opacity: .85; text-align: center; }
+
+/* Som liga/desliga (segurar) */
+#viewer .snd-btn { left: calc(76px + env(safe-area-inset-left)); }
+#home .snd-btn { top: auto; bottom: calc(12px + env(safe-area-inset-bottom)); }

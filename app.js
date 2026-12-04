@@ -18,7 +18,7 @@
       ios: '<b>iPhone:</b> para tela cheia de verdade, toque em <b>Compartilhar</b> ⬆️ → <b>Adicionar à Tela de Início</b> e abra pelo ícone.',
       iosGuided: 'Para a criança não sair do app, use o <b>Acesso Guiado</b> (Ajustes → Acessibilidade → Acesso Guiado; depois clique 3× no botão lateral).',
       android: '<b>Android:</b> no menu ⋮ do navegador, use <b>Instalar app</b> / <b>Adicionar à tela inicial</b>. Para a criança não sair do app, ative a <b>Fixação de app</b> (Configurações → Segurança → Fixar app).',
-      hold: 'Para voltar ao menu: <b>segure</b> o botão 🏠 por 1 segundo.',
+      hold: 'Para voltar ao menu: <b>segure</b> o botão 🏠 por 1 segundo. Para ligar/desligar o som: segure o 🔊.',
       credits: 'Créditos das fotos, sons e vídeos', videos: 'Vídeos',
     },
     de: {
@@ -26,7 +26,7 @@
       ios: '<b>iPhone:</b> Für echten Vollbildmodus auf <b>Teilen</b> ⬆️ → <b>Zum Home-Bildschirm</b> tippen und die App über das Symbol öffnen.',
       iosGuided: 'Damit das Kind die App nicht verlassen kann: <b>Geführter Zugriff</b> (Einstellungen → Bedienungshilfen → Geführter Zugriff; dann 3× die Seitentaste drücken).',
       android: '<b>Android:</b> im Browser-Menü ⋮ <b>App installieren</b> / <b>Zum Startbildschirm hinzufügen</b>. Damit das Kind die App nicht verlassen kann: <b>App anpinnen</b> (Einstellungen → Sicherheit → App anpinnen).',
-      hold: 'Zurück zum Menü: den 🏠-Knopf 1 Sekunde lang <b>gedrückt halten</b>.',
+      hold: 'Zurück zum Menü: den 🏠-Knopf 1 Sekunde lang <b>gedrückt halten</b>. Ton ein/aus: den 🔊-Knopf gedrückt halten.',
       credits: 'Nachweise für Fotos, Geräusche und Videos', videos: 'Videos',
     },
   };
@@ -42,7 +42,9 @@
     localStorage.setItem('prefs', JSON.stringify(prefs));
     document.body.classList.toggle('night', prefs.night);
   };
-  optSound.onchange = optNight.onchange = savePrefs;
+  const sndIcons = () => document.querySelectorAll('.snd-btn span').forEach((el) => { el.textContent = prefs.sound ? '🔊' : '🔇'; });
+  optSound.onchange = optNight.onchange = () => { savePrefs(); sndIcons(); };
+  sndIcons();
   document.body.classList.toggle('night', prefs.night);
 
   // idioma da interface: em "ambos", textos de ajuda aparecem nos dois
@@ -161,6 +163,10 @@
   });
   function act(a) {
     if (a === 'home') show('home');
+    if (a === 'sound') {
+      prefs.sound = !prefs.sound; optSound.checked = prefs.sound; savePrefs(); sndIcons();
+      if (!prefs.sound) stopSound();
+    }
     if (a === 'start') { show('start'); if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {}); }
   }
 

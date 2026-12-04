@@ -155,23 +155,11 @@
   "author": "Suniltg at Malayalam Wikipedia",
   "license": "CC BY 3.0"
  },
- "img/veiculos/barco.jpg": {
-  "file": "File:Hunter 260 sailboat Sea Esta 1246.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Hunter_260_sailboat_Sea_Esta_1246.jpg",
-  "author": "Ahunt",
-  "license": "CC0"
- },
  "img/animais/girafa.jpg": {
   "file": "File:Giraffe Mikumi National Park.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg",
   "author": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikimedia CH. (Submit your project!) For all the files concerned, please see the category Supported by Wikimedia CH. العربية ∙ বাংলা ∙ čeština ∙ Deutsch ∙ English ∙ Esperanto ∙ español ∙ français ∙ galego ∙ हिन्दी ∙ magyar ∙ italiano ∙ 日本語 ∙ македонски ∙ Nederlands ∙ português do Brasil ∙ rumantsch ∙ русский ∙ sicilianu ∙ slovenščina ∙ தமிழ் ∙ українська ∙ 中文 ∙ +/−",
   "license": "GFDL 1.2"
- },
- "img/veiculos/bicicleta.jpg": {
-  "file": "File:Left side of Flying Pigeon.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg",
-  "author": "齐健 from Peking, People's Republic of China",
-  "license": "CC BY 2.0"
  },
  "img/animais/urso.jpg": {
   "file": "File:2010-kodiak-bear-1.jpg",
@@ -208,18 +196,6 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
   "author": "NASA",
   "license": "Public domain"
- },
- "img/veiculos/aviao.jpg": {
-  "file": "File:United A320 N405UA at BOS (33787222465).jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg",
-  "author": "G B_NZ",
-  "license": "CC BY-SA 2.0"
- },
- "img/veiculos/trem.jpg": {
-  "file": "File:Поезд на фоне горы Шатрище. Воронежская область.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5._%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg",
-  "author": "Алексей Задонский",
-  "license": "CC BY-SA 4.0"
  },
  "img/legumes/cenoura.jpg": {
   "file": "File:Vegetable-Carrot-Bundle-wStalks.jpg",
@@ -269,12 +245,6 @@
   "author": "Giles Laurent",
   "license": "CC BY-SA 4.0"
  },
- "img/veiculos/onibus.jpg": {
-  "file": "File:LTZ1328-19-20241030-160332.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg",
-  "author": "SIA321",
-  "license": "CC BY-SA 4.0"
- },
  "img/animais/tartaruga.jpg": {
   "file": "File:Green sea turtle (Chelonia mydas) Moorea.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
@@ -293,47 +263,11 @@
   "author": "euqirneto",
   "license": "CC BY 4.0"
  },
- "img/veiculos/carro.jpg": {
-  "file": "File:White Toyota Corolla sedan in San Jose California dllu.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg",
-  "author": "Daniel Lu (User:dllu)",
-  "license": "CC BY-SA 4.0"
- },
- "img/veiculos/foguete.jpg": {
-  "file": "File:Soyuz TMA-9 launch.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-9_launch.jpg",
-  "author": "Bill Ingalls",
-  "license": "Public domain"
- },
- "img/veiculos/trator.jpg": {
-  "file": "File:Ford 8N.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Ford_8N.jpg",
-  "author": "Mulad",
-  "license": "CC BY 2.0"
- },
- "img/veiculos/bombeiros.jpg": {
-  "file": "File:Dublin Fire Brigade Pump Ladder D32.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg",
-  "author": "William Murphy",
-  "license": "CC BY-SA 2.0"
- },
- "img/veiculos/helicoptero.jpg": {
-  "file": "File:VH-SUF Taking Off.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg",
-  "author": "Fly45yt",
-  "license": "CC BY 4.0"
- },
  "snd/leao.mp3": {
   "file": "File:Lion raring-sound1TamilNadu178.ogg",
   "source": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg",
   "author": "த*உழவன்",
   "license": "Public domain"
- },
- "snd/barco.mp3": {
-  "file": "File:Oceanwavescrushing.ogg",
-  "source": "https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg",
-  "author": "Luftrum",
-  "license": "CC BY 3.0"
  },
  "snd/coruja.mp3": {
   "file": "File:Strix aluco - Tawny Owl XC500920.mp3",

@@ -1,5 +1,5 @@
 // Service worker: deixa o app funcionando sem internet (fotos e sons ficam guardados no aparelho).
-const CACHE = 'aero-v4';
+const CACHE = 'aero-v5';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'content.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 

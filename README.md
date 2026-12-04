@@ -2,7 +2,7 @@
 
 🇧🇷 Português · 🇦🇹 [Deutsch](#-deutsch)
 
-Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais, frutas, legumes, veículos e cores para uma criança pequena — feito para usar no celular, na cama, sem distrações.
+Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais, frutas, legumes, objetos e cores para uma criança pequena — feito para usar no celular, na cama, sem distrações.
 
 ## Como usar
 
@@ -14,10 +14,11 @@ Um site simples, em tela cheia, para mostrar fotos (e alguns vídeos) de animais
 
 Na tela da foto:
 
-- **Tocar na foto** → toca o som de verdade (latido, mugido, mar, floresta, trem…) e a foto pula. Itens sem gravação fazem um "plim" suave. O app não usa a voz do celular.
+- **Tocar na foto** → toca o som de verdade (latido, mugido, mar, floresta, relógio…) e a foto pula. Itens sem gravação fazem um "plim" suave. O app não usa a voz do celular.
 - **Arrastar para o lado** ou usar as setas ‹ › → próxima / anterior.
 - **▶ vermelho** → vídeo daquele animal.
 - **🏠** → precisa **segurar 1 segundo** para voltar ao menu (assim a criança não sai sem querer).
+- **🔊 / 🔇** → **segure 1 segundo** para desligar ou ligar o som (também na tela das categorias).
 
 Na tela inicial há a opção **Modo noite** (tela mais escura e quente) e para ligar/desligar os sons.
 
@@ -30,7 +31,7 @@ Depois do primeiro acesso, as fotos ficam guardadas no aparelho e o app funciona
 
 ## Conteúdo
 
-O conteúdo fica em [`content.json`](content.json). Todo o app existe em **português do Brasil** e **alemão austríaco** (na tela inicial: 🇧🇷, 🇦🇹 ou os dois). Para adicionar um item, inclua uma linha com `id`, `name` / `name_de` (nome em português / alemão austríaco), `sound` (opcional: arquivo de som em `snd/`) e `wiki` (título do artigo na Wikipedia em inglês, de onde vem a foto) e rode:
+O conteúdo fica em [`content.json`](content.json). Todo o app existe em **português do Brasil** e **alemão austríaco** (na tela inicial: 🇧🇷, 🇦🇹 ou os dois). Para adicionar um item, inclua uma linha com `id`, `name` / `name_de` (nome em português / alemão austríaco), `sound_src` (opcional: arquivo de som no Commons, baixado com `python3 tools/fetch_sounds.py`) e `wiki` (título do artigo na Wikipedia em inglês, de onde vem a foto) e rode:
 
 ```sh
 python3 tools/fetch_images.py <id>      # baixa a foto e atualiza credits.json
@@ -49,7 +50,7 @@ python3 -m http.server 8000
 
 ## 🇦🇹 Deutsch
 
-Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos) von Tieren, Obst, Gemüse, Fahrzeugen und Farben zu zeigen — fürs Handy gemacht, zum Anschauen im Bett, ohne Ablenkung. Die ganze App gibt es auf **Portugiesisch (Brasilien)** und **Deutsch (Österreich)**; auf der Startseite wählt man 🇧🇷, 🇦🇹 oder beide (dann stehen die Namen in beiden Sprachen da).
+Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos) von Tieren, Obst, Gemüse, Sachen und Farben zu zeigen — fürs Handy gemacht, zum Anschauen im Bett, ohne Ablenkung. Die ganze App gibt es auf **Portugiesisch (Brasilien)** und **Deutsch (Österreich)**; auf der Startseite wählt man 🇧🇷, 🇦🇹 oder beide (dann stehen die Namen in beiden Sprachen da).
 
 ### So geht's
 
@@ -61,10 +62,11 @@ Eine einfache Vollbild-Website, um einem kleinen Kind Fotos (und ein paar Videos
 
 Beim Foto:
 
-- **Aufs Foto tippen** → ein echtes Geräusch ertönt (Bellen, Muhen, Meer, Wald, Zug …) und das Foto hüpft. Einträge ohne Aufnahme machen ein sanftes „Pling“. Die App verwendet keine Computerstimme.
+- **Aufs Foto tippen** → ein echtes Geräusch ertönt (Bellen, Muhen, Meer, Wald, Uhr …) und das Foto hüpft. Einträge ohne Aufnahme machen ein sanftes „Pling“. Die App verwendet keine Computerstimme.
 - **Zur Seite wischen** oder die Pfeile ‹ › → nächstes / voriges Bild.
 - **Roter ▶-Knopf** → Video zu diesem Tier.
 - **🏠** → **1 Sekunde gedrückt halten**, um zurück ins Menü zu kommen (damit das Kind nicht aus Versehen rauskommt).
+- **🔊 / 🔇** → **1 Sekunde gedrückt halten**, um den Ton aus- oder einzuschalten (auch bei den Kategorien).
 
 Auf der Startseite gibt es den **Nachtmodus** (dunkler, wärmerer Bildschirm) und einen Schalter für die Geräusche.
 
