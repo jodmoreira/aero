@@ -403,14 +403,14 @@
      "name": "Mamão",
      "name_de": "Papaya",
      "wiki": "Papaya",
-     "file": "File:Papaya half.jpg"
+     "own_photo": true
     },
     {
      "id": "maracuja",
      "name": "Maracujá",
      "name_de": "Maracuja",
      "wiki": "Passiflora edulis",
-     "file": "File:Passionsfrucht-Gelbe Marakuja (offen).jpg"
+     "own_photo": true
     },
     {
      "id": "goiaba",
@@ -429,7 +429,7 @@
      "name": "Açaí",
      "name_de": "Açaí",
      "wiki": "Euterpe oleracea",
-     "file": "File:Owoce Acai.jpg"
+     "own_photo": true
     },
     {
      "id": "jabuticaba",
@@ -442,7 +442,7 @@
      "name": "Coco",
      "name_de": "Kokosnuss",
      "wiki": "Coconut",
-     "file": "File:Tender coconut image.jpg"
+     "own_photo": true
     },
     {
      "id": "acerola",
@@ -660,7 +660,7 @@
      "name": "Cama",
      "name_de": "Bett",
      "wiki": "Bed",
-     "file": "File:Cozy bedroom with a large bed and simple decor in a modern home.jpg"
+     "own_photo": true
     },
     {
      "id": "chave",

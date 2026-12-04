@@ -2,7 +2,8 @@
 
 Uso: python3 tools/fetch_images.py [id ...]
 Faz poucas chamadas em lote à API (para respeitar os limites da Wikimedia) e baixa as fotos de upload.wikimedia.org.
-Um item pode ter "file": "File:Nome.jpg" para escolher uma foto específica do Commons.
+Um item pode ter "file": "File:Nome.jpg" para escolher uma foto específica do Commons,
+ou "own_photo": true quando a foto foi colocada à mão em img/ (o script não a substitui).
 """
 import io, json, pathlib, re, sys, time, urllib.parse, urllib.request
 from PIL import Image
@@ -37,7 +38,7 @@ def main(only):
     todo = []
     for cat in data["categories"]:
         for it in cat["items"]:
-            if it.get("hex"):
+            if it.get("hex") or it.get("own_photo"):
                 continue
             out = ROOT / "img" / cat["id"] / f"{it['id']}.jpg"
             if (only and it["id"] in only) or (not only and not out.exists()):

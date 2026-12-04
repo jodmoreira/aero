@@ -13,15 +13,15 @@
 <body>
 <a class="back" href="./">← Voltar · Zurück</a>
 <h1>Créditos · Bildnachweise</h1>
-<p>Todas as fotos, sons e vídeos vêm do <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, sob licenças livres. Obrigado aos autores!</p>
-<p lang="de-AT">Alle Fotos, Geräusche und Videos stammen von <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> und stehen unter freien Lizenzen. Danke an die Urheberinnen und Urheber!</p>
+<p>Quase todas as fotos, sons e vídeos vêm do <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, sob licenças livres (algumas fotos foram enviadas pela família). Obrigado aos autores!</p>
+<p lang="de-AT">Fast alle Fotos, Geräusche und Videos stammen von <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> und stehen unter freien Lizenzen (einige Fotos hat die Familie beigesteuert). Danke an die Urheberinnen und Urheber!</p>
 <ul id="list"></ul>
 <script>
 fetch('credits.json').then(r => r.json()).then(c => {
   const ul = document.getElementById('list');
   Object.entries(c).forEach(([path, m]) => {
     const li = document.createElement('li');
-    const a = document.createElement('a'); a.href = m.source; a.textContent = path.split('/').pop();
+    const a = document.createElement(m.source ? 'a' : 'span'); if (m.source) a.href = m.source; a.textContent = path.split('/').pop();
     li.append(a, ` — ${m.author || 'autor desconhecido · Urheber unbekannt'} — ${m.license || ''}`);
     ul.appendChild(li);
   });
